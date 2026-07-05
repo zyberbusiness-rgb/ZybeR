@@ -12,7 +12,7 @@ const SERVICES = [
     icon: LayoutTemplate,
     title: "Editor de sitios web",
     description:
-      "Diseña, edita y publica tu sitio web con ayuda de IA. Bloques listos para usar, sin código y con el mismo estilo premium de tu marca.",
+      "Diseña, edita y publica tu sitio web. Bloques listos para usar, sin código y con el mismo estilo premium de tu marca.",
     tags: ["Editor visual", "Plantillas IA", "Publicación 1-click"],
     featured: true,
   },
@@ -51,7 +51,7 @@ export function Services() {
             Servicios
           </span>
           <h2 className="font-display mt-4 text-3xl font-semibold md:text-4xl">
-            Todo lo que tu negocio necesita para operar con IA
+            Todo lo que tu negocio necesita para operar
           </h2>
           <p className="mt-4 text-muted">
             Automatización, agentes inteligentes, integraciones — y ahora también

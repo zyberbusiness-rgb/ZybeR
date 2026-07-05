@@ -34,7 +34,7 @@ export function Testimonials() {
             Testimonios
           </span>
           <h2 className="font-display mt-4 text-3xl font-semibold md:text-4xl">
-            Negocios que ya trabajan con IA
+            Negocios que ya trabajan con nosotros
           </h2>
         </Reveal>
 

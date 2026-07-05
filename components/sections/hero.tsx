@@ -7,7 +7,7 @@ import { buttonClasses } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Reveal } from "@/components/motion/reveal";
 
-const ROBOT_SCENE_URL = "https://prod.spline.design/PyzDhpQ9E5f1E3MT/scene.splinecode";
+const ROBOT_SCENE_URL = "/robot-scene.splinecode";
 
 const TRUST_ITEMS = [
   "Procesos optimizados",
@@ -44,9 +44,9 @@ export function Hero() {
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted md:text-lg">
             Procesos optimizados, soluciones a medida y una mejora real de
-            eficiencia. ZybeR conecta agentes de IA, automatizaciones e
+            eficiencia. ZybeR conecta agentes, automatizaciones e
             integraciones para que tu negocio trabaje solo — ahora también con
-            un editor de sitios web incluido.
+            un editor de sitios web.
           </p>
 
           <div className="mt-9 flex flex-col gap-4 sm:flex-row">

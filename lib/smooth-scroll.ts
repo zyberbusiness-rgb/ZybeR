@@ -14,12 +14,29 @@ function getAdaptiveDuration(distance: number): number {
 }
 
 let activeFrame: number | null = null;
+let cancelListenersAttached = false;
 
-export function smoothScrollTo(targetY: number) {
+function cancelActiveScroll() {
   if (activeFrame !== null) {
     cancelAnimationFrame(activeFrame);
     activeFrame = null;
   }
+}
+
+// Once the user grabs the page (touch drag or wheel), our animation must
+// get out of the way immediately — otherwise the forced window.scrollTo()
+// on every frame fights the browser's native touch/momentum scrolling,
+// which is what makes mobile scrolling feel choppy.
+function ensureCancelListeners() {
+  if (cancelListenersAttached || typeof window === "undefined") return;
+  cancelListenersAttached = true;
+  window.addEventListener("touchstart", cancelActiveScroll, { passive: true });
+  window.addEventListener("wheel", cancelActiveScroll, { passive: true });
+}
+
+export function smoothScrollTo(targetY: number) {
+  ensureCancelListeners();
+  cancelActiveScroll();
 
   const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
   const clampedTarget = Math.min(Math.max(targetY, 0), Math.max(maxScroll, 0));

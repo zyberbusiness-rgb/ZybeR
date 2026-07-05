@@ -1,14 +1,47 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { Suspense, useCallback, useEffect, useRef, useState, type MouseEvent } from "react";
+import {
+  Component,
+  Suspense,
+  useCallback,
+  useEffect,
+  useRef,
+  useState,
+  type MouseEvent,
+  type ReactNode,
+} from "react";
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import { cn } from "@/lib/utils";
+import { useFinePointer } from "@/lib/use-fine-pointer";
 
 const Spline = dynamic(() => import("@splinetool/react-spline"), {
   ssr: false,
   loading: () => null,
 });
+
+// Spline throws (e.g. "Failed to fetch" when its CDN is unreachable) instead
+// of rejecting gracefully, so a plain try/catch can't catch it — only a real
+// error boundary can, otherwise the whole page crashes.
+class SplineErrorBoundary extends Component<
+  { onError: () => void; children: ReactNode },
+  { hasError: boolean }
+> {
+  state = { hasError: false };
+
+  static getDerivedStateFromError() {
+    return { hasError: true };
+  }
+
+  componentDidCatch() {
+    this.props.onError();
+  }
+
+  render() {
+    if (this.state.hasError) return null;
+    return this.props.children;
+  }
+}
 
 interface InteractiveRobotSplineProps {
   scene: string;
@@ -19,6 +52,7 @@ export function InteractiveRobotSpline({ scene, className }: InteractiveRobotSpl
   const [loaded, setLoaded] = useState(false);
   const [failed, setFailed] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
+  const isFinePointer = useFinePointer();
 
   const mouseX = useMotionValue(0);
   const mouseY = useMotionValue(0);
@@ -55,9 +89,9 @@ export function InteractiveRobotSpline({ scene, className }: InteractiveRobotSpl
   return (
     <motion.div
       ref={containerRef}
-      onMouseMove={handleMouseMove}
-      onMouseLeave={handleMouseLeave}
-      style={{ rotateX, rotateY, transformPerspective: 1000 }}
+      onMouseMove={isFinePointer ? handleMouseMove : undefined}
+      onMouseLeave={isFinePointer ? handleMouseLeave : undefined}
+      style={isFinePointer ? { rotateX, rotateY, transformPerspective: 1000 } : undefined}
       className={cn("relative w-full h-full", className)}
     >
       {!loaded && !failed && (
@@ -78,16 +112,26 @@ export function InteractiveRobotSpline({ scene, className }: InteractiveRobotSpl
       )}
 
       {!failed && (
-        <Suspense fallback={null}>
-          <Spline
-            scene={scene}
-            onLoad={() => setLoaded(true)}
-            className={cn(
-              "w-full h-full transition-opacity duration-700",
-              loaded ? "opacity-100" : "opacity-0"
-            )}
-          />
-        </Suspense>
+        <SplineErrorBoundary onError={() => setFailed(true)}>
+          <Suspense fallback={null}>
+            <Spline
+              scene={scene}
+              onLoad={() => setLoaded(true)}
+              renderOnDemand
+              className={cn(
+                "w-full h-full transition-opacity duration-700",
+                loaded ? "opacity-100" : "opacity-0",
+                // Touch devices: scene renders and is visible, but never
+                // receives pointer/touch input — no drag-rotate, no pinch
+                // zoom, and no touch listeners left to fight native scroll.
+                // renderOnDemand also means it only re-renders on an actual
+                // interaction, so with input blocked it paints once and
+                // goes idle instead of looping every frame during scroll.
+                !isFinePointer && "pointer-events-none touch-none select-none"
+              )}
+            />
+          </Suspense>
+        </SplineErrorBoundary>
       )}
     </motion.div>
   );

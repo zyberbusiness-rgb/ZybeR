@@ -122,8 +122,17 @@ body {
   .glass {
     background: linear-gradient(180deg, rgba(19, 19, 32, 0.6), rgba(13, 13, 20, 0.4));
     backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
     border: 1px solid var(--border-subtle);
+  }
+
+  /* backdrop-filter forces continuous recompositing behind every .glass
+     panel as the page scrolls beneath it — expensive on mobile GPUs. Swap
+     it for a solid-ish background below the point touch devices take over. */
+  @media (max-width: 768px), (pointer: coarse) {
+    .glass {
+      background: rgba(15, 15, 22, 0.94);
+      backdrop-filter: none;
+    }
   }
 
   .glow-border {
