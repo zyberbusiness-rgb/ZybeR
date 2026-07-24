@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cala Azul — a table above the tide</title>
+<meta name="description" content="Beach club on the cove at Cap de Mar. Pool at noon, vermut at five, embers at midnight.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f6f3ec'/%3E%3Ccircle cx='16' cy='13' r='6' fill='%23e8b04b'/%3E%3Cpath d='M4,24 q4,-4 8,0 t8,0 t8,0' stroke='%231268b3' stroke-width='2.5' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav__brand" href="#top">CALA AZUL</a>
+  <div class="nav__suntrack" aria-hidden="true">
+    <div class="suntrack__arc">
+      <span class="suntrack__sun" id="sun"></span>
+    </div>
+    <span class="suntrack__label" id="sun-label">golden hour</span>
+  </div>
+  <div class="nav__links">
+    <a href="#day">The Day</a>
+    <a href="#barca">De la Barca</a>
+    <a href="#cove">The Cove</a>
+    <a class="nav__cta" href="#book">Reserve</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero__image" aria-hidden="true"></div>
+  <div class="hero__wash" aria-hidden="true"></div>
+  <div class="hero__content">
+    <p class="hero__eyebrow">CAP DE MAR · BALEARES · EST. 1987</p>
+    <h1 class="hero__title">Cala <em>Azul</em></h1>
+    <p class="hero__sub">A table above the tide.</p>
+    <p class="hero__now" id="hero-now">The terrace is golden right now — dinner is being set.</p>
+  </div>
+  <div class="hero__wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+      <path class="wave-a" d="M0,55 C240,20 480,80 720,55 C960,30 1200,75 1440,45 L1440,90 L0,90 Z"/>
+      <path class="wave-b" d="M0,68 C260,40 520,88 780,64 C1040,40 1240,82 1440,60 L1440,90 L0,90 Z"/>
+    </svg>
+  </div>
+</header>
+
+<section class="day" id="day">
+  <p class="eyebrow reveal">The shape of a day</p>
+  <h2 class="section-title reveal">Noon to midnight,<br><em>tide permitting</em></h2>
+  <div class="hours">
+    <div class="hour reveal" data-hour="12">
+      <span class="hour__time">12:00</span>
+      <span class="hour__sun hour__sun--noon" aria-hidden="true"></span>
+      <h3>The pool</h3>
+      <p>Salt water, stone lip, gin with too much ice. The kitchen sends cold things on small plates.</p>
+    </div>
+    <div class="hour reveal" data-hour="17">
+      <span class="hour__time">17:00</span>
+      <span class="hour__sun hour__sun--vermut" aria-hidden="true"></span>
+      <h3>Vermut</h3>
+      <p>The Spanish hour. Olives, anchovies, crisps, and the slow argument about whose round it is.</p>
+    </div>
+    <div class="hour reveal" data-hour="20">
+      <span class="hour__time">20:00</span>
+      <span class="hour__sun hour__sun--dinner" aria-hidden="true"></span>
+      <h3>Dinner</h3>
+      <p>Whatever the boats brought, over the coals, under the vine canopy, while the sky does its thing.</p>
+    </div>
+    <div class="hour reveal" data-hour="24">
+      <span class="hour__time">00:00</span>
+      <span class="hour__sun hour__sun--embers" aria-hidden="true"></span>
+      <h3>Embers</h3>
+      <p>Herbal liqueurs nobody planned to order, the grill cooling, someone's cousin with a guitar.</p>
+    </div>
+  </div>
+</section>
+
+<section class="barca" id="barca">
+  <div class="barca__inner">
+    <p class="eyebrow reveal">De la barca — from the boat</p>
+    <h2 class="section-title reveal">The sea decides<br><em>the menu</em></h2>
+
+    <div class="platos">
+      <figure class="plato reveal">
+        <div class="plato__img"><img src="assets/dish-gamba.png" alt="Red prawns in a cracked salt crust with lemon" loading="lazy"></div>
+        <figcaption>
+          <span class="plato__row"><span class="plato__name">Gamba roja a la sal</span><span class="plato__price">34&nbsp;€</span></span>
+          <span class="plato__desc">Red prawns in a salt crust, cracked at the table.</span>
+        </figcaption>
+      </figure>
+      <figure class="plato reveal">
+        <div class="plato__img"><img src="assets/dish-lubina.png" alt="Whole grilled sea bass over vine embers with charred lemon" loading="lazy"></div>
+        <figcaption>
+          <span class="plato__row"><span class="plato__name">Lubina a la brasa</span><span class="plato__price">41&nbsp;€</span></span>
+          <span class="plato__desc">Whole sea bass over vine embers, lemon from the tree.</span>
+        </figcaption>
+      </figure>
+      <figure class="plato reveal">
+        <div class="plato__img"><img src="assets/dish-pulpo.png" alt="Octopus with confit potato and smoked paprika oil" loading="lazy"></div>
+        <figcaption>
+          <span class="plato__row"><span class="plato__name">Pulpo con papas</span><span class="plato__price">26&nbsp;€</span></span>
+          <span class="plato__desc">Octopus, confit potato, smoked paprika oil.</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <p class="barca__more reveal">And the rest of the boat —</p>
+    <ul class="catch">
+      <li class="catch__item reveal">
+        <div class="catch__row"><h3>Gamba roja a la sal</h3><span class="catch__price">34</span></div>
+        <p>Red prawns in a salt crust, cracked at the table. Suck the heads; we won't tell.</p>
+      </li>
+      <li class="catch__item reveal">
+        <div class="catch__row"><h3>Lubina a la brasa</h3><span class="catch__price">41</span></div>
+        <p>Whole sea bass over vine embers, lemon from the tree by the kitchen door.</p>
+      </li>
+      <li class="catch__item reveal">
+        <div class="catch__row"><h3>Arroz del señorito</h3><span class="catch__price">28<span class="catch__pp">/pp</span></span></div>
+        <p>Lazy man's rice — everything peeled, nothing to fight with. Twenty minutes, worth thirty.</p>
+      </li>
+      <li class="catch__item reveal">
+        <div class="catch__row"><h3>Pulpo con papas</h3><span class="catch__price">26</span></div>
+        <p>Octopus, confit potato, smoked paprika oil. The dish the regulars won't let us retire.</p>
+      </li>
+      <li class="catch__item reveal">
+        <div class="catch__row"><h3>Tarta de la abuela</h3><span class="catch__price">12</span></div>
+        <p>Biscuit, chocolate, and the abuela in question checks the fridge every morning.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="cove" id="cove">
+  <div class="cove__wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+      <path d="M0,40 C240,10 480,60 720,40 C960,20 1200,55 1440,30 L1440,0 L0,0 Z" fill="#f6f3ec"/>
+    </svg>
+  </div>
+  <div class="cove__inner">
+    <p class="eyebrow eyebrow--light reveal">The cove itself</p>
+    <h2 class="section-title section-title--light reveal">Forty steps down,<br><em>a different planet</em></h2>
+    <div class="cove__stats">
+      <div class="stat reveal"><span class="stat__num" id="water-temp">26°</span><span class="stat__label">water, this afternoon</span></div>
+      <div class="stat reveal"><span class="stat__num">7</span><span class="stat__label">boats at anchor</span></div>
+      <div class="stat reveal"><span class="stat__num">0</span><span class="stat__label">bars between you &amp; the horizon</span></div>
+      <div class="stat reveal"><span class="stat__num">50+</span><span class="stat__label">SPF we actually recommend</span></div>
+    </div>
+    <p class="cove__note reveal">The cala faces west — stay for the sunset or regret it from the car park.</p>
+  </div>
+</section>
+
+<footer class="book" id="book">
+  <div class="book__inner">
+    <p class="eyebrow reveal">Reservations</p>
+    <h2 class="section-title reveal">Claim your<br><em>square of shade</em></h2>
+    <div class="book__cards">
+      <a class="book-card reveal" href="mailto:hola@calaazul.club?subject=Daybed">
+        <h3>Daybed</h3>
+        <p>Two people, one umbrella, zero obligations. Includes a bottle of cava on ice.</p>
+        <span class="book-card__go">from 90 € / day —</span>
+      </a>
+      <a class="book-card reveal" href="mailto:hola@calaazul.club?subject=Dinner">
+        <h3>Dinner table</h3>
+        <p>Under the vines, feet in espadrilles, the grill within smelling distance.</p>
+        <span class="book-card__go">book the 20:00 —</span>
+      </a>
+      <a class="book-card reveal" href="mailto:hola@calaazul.club?subject=Sunset%20rocks">
+        <h3>Sunset rocks</h3>
+        <p>The four tables on the rocks. First come, first mesmerised. Cash bar, blankets after dark.</p>
+        <span class="book-card__go">no bookings — arrive by 19:30</span>
+      </a>
+    </div>
+    <form class="bform reveal" id="bform" novalidate>
+      <h3 class="bform__title">Reserve your spot</h3>
+      <div class="bform__grid">
+        <div class="bform__field">
+          <label for="bf-type">What are you after</label>
+          <select id="bf-type" name="type" required>
+            <option value="" selected disabled>choose</option>
+            <option value="daybed">Daybed — from 90 €</option>
+            <option value="dinner">Dinner table — 20:00</option>
+            <option value="sunset" disabled>Sunset rocks — no bookings, arrive by 19:30</option>
+          </select>
+        </div>
+        <div class="bform__field">
+          <label for="bf-date">Date</label>
+          <input id="bf-date" name="date" type="date" required>
+        </div>
+        <div class="bform__field">
+          <label for="bf-guests">Guests</label>
+          <select id="bf-guests" name="guests" required>
+            <option value="" selected disabled>—</option>
+            <option>2</option><option>3</option><option>4</option>
+            <option>5</option><option>6</option><option>7</option><option>8</option>
+          </select>
+        </div>
+        <div class="bform__field">
+          <label for="bf-name">Name</label>
+          <input id="bf-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="bform__field bform__field--wide">
+          <label for="bf-email">Email</label>
+          <input id="bf-email" name="email" type="email" autocomplete="email" required>
+        </div>
+      </div>
+      <p class="bform__error" id="bform-error" role="alert" aria-live="polite"></p>
+      <button class="bform__submit" type="submit">Hold my square of shade</button>
+      <p class="bform__hint">No deposit — just turn up smelling of sunscreen.</p>
+    </form>
+    <div class="bform__done" id="bform-done" hidden aria-live="polite">
+      <p class="bform__done-line">Hecho — your spot is held.</p>
+      <p class="bform__done-sub">We'll confirm by this evening. If the tramuntana blows, we ring you before you drive down.</p>
+    </div>
+    <p class="book__fine">Cala Azul · Camí de la Cala s/n, Cap de Mar · May — October, weather willing · hola@calaazul.club</p>
+  </div>
+</footer>
+
+<a class="portal-return" href="../../index.html" aria-label="Back to Ten Tables portal">⟵ Ten Tables</a>
+
+<script src="main.js"></script>
+</body>
+</html>

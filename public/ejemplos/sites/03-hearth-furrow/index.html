@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hearth &amp; Furrow — a farm with a kitchen</title>
+<meta name="description" content="Thirty acres, one long table. Dinner grows here.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400&family=Karla:wght@300;400;500&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23efe7d8'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='18' fill='%236b7a3f' text-anchor='middle'%3E❋%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<nav class="nav">
+  <a class="nav__brand" href="#top">Hearth <span class="amp">&amp;</span> Furrow</a>
+  <div class="nav__links">
+    <a href="#seasons">The seasons</a>
+    <a href="#rows">From the rows</a>
+    <a href="#table">Long table</a>
+    <a class="nav__cta" href="#visit">Visit the farm</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero__copy">
+    <p class="eyebrow reveal">Thirty acres in the Vale · est. 2014</p>
+    <h1 class="hero__title reveal">Dinner<br>grows<br><em>here.</em></h1>
+    <p class="hero__sub reveal">We are a farm first and a restaurant second — the kitchen is forty steps from the rows, and the menu is written each morning by whatever came up overnight.</p>
+    <div class="hero__actions reveal">
+      <a class="btn" href="#table">Book the long table</a>
+      <span class="hand-note" aria-hidden="true">muddy boots welcome ↝</span>
+    </div>
+  </div>
+  <figure class="hero__figure reveal">
+    <div class="hero__arch">
+      <img src="assets/hero.png" alt="A harvest spread of heirloom tomatoes, bread and ceramics on a weathered farm table in golden light">
+    </div>
+    <figcaption class="hero__caption">The last of the August table, photographed before we ate it.</figcaption>
+  </figure>
+</header>
+
+<section class="seasons" id="seasons">
+  <div class="seasons__head">
+    <p class="eyebrow reveal">The turning year</p>
+    <h2 class="section-title reveal">We cook in circles,<br>not in courses</h2>
+    <p class="seasons__lede reveal">Choose a month. The wheel is our whole pantry — nothing on the plate that isn't on the wheel.</p>
+  </div>
+
+  <div class="seasons__body">
+    <div class="wheel-wrap reveal">
+      <svg id="wheel" class="wheel" viewBox="-110 -110 220 220" role="group" aria-label="Seasonal produce wheel, twelve months">
+        <!-- segments drawn by JS -->
+      </svg>
+      <div class="wheel__hub" aria-hidden="true">
+        <span class="wheel__hub-month" id="hub-month">Jul</span>
+        <span class="wheel__hub-word" id="hub-word">high summer</span>
+      </div>
+    </div>
+
+    <div class="seasons__panel reveal">
+      <h3 class="seasons__month" id="panel-month">July</h3>
+      <p class="seasons__mood" id="panel-mood">High summer — the rows outrun the kitchen and we pickle what we can't chase.</p>
+      <ul class="seasons__list" id="panel-list">
+        <!-- filled by JS -->
+      </ul>
+      <p class="seasons__hint"><span class="hand-note">click a month — the leaf follows ↝</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="rows" id="rows">
+  <div class="rows__inner">
+    <p class="eyebrow eyebrow--light reveal">From the rows, this week</p>
+    <h2 class="section-title section-title--light reveal">Picked, pulled, or dug<br>within forty steps</h2>
+    <div class="rows__grid">
+      <article class="crop reveal">
+        <span class="crop__tag">row 4</span>
+        <h3>Heirloom tomatoes</h3>
+        <p>Nine varieties, none round. Served warm from the vine with salt we smoke over vine prunings.</p>
+      </article>
+      <article class="crop reveal">
+        <span class="crop__tag">row 11</span>
+        <h3>Candy beetroot</h3>
+        <p>Striped like a barber's pole. Roasted whole in embers, skin on, butter after.</p>
+      </article>
+      <article class="crop reveal">
+        <span class="crop__tag">orchard</span>
+        <h3>Discovery apples</h3>
+        <p>First of the year. Pressed for the table juice; the bruised ones become tonight's chutney.</p>
+      </article>
+      <article class="crop reveal">
+        <span class="crop__tag">hedgerow</span>
+        <h3>Elderflower</h3>
+        <p>Foraged at dawn while the pollen still holds. Cordial, fritters, and a vinegar for next year.</p>
+      </article>
+      <article class="crop reveal">
+        <span class="crop__tag">the barn</span>
+        <h3>Raw milk &amp; kefir</h3>
+        <p>From our neighbour's herd, still warm at collection. The butter is churned to order on Fridays.</p>
+      </article>
+      <article class="crop reveal">
+        <span class="crop__tag">row 2</span>
+        <h3>Climbing beans</h3>
+        <p>Blue Lake and Borlotti on hazel poles. Blanched, blistered, dressed in green-tomato oil.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="table" id="table">
+  <div class="table__inner">
+    <p class="eyebrow reveal">The long table</p>
+    <h2 class="section-title reveal">One table, twenty-two chairs,<br>whatever the farm says</h2>
+    <p class="table__lede reveal">Once a week we push everything together and cook a single supper for whoever booked first. Five courses, family style, cider from the orchard, no menu until you sit down.</p>
+    <div class="table__dates">
+      <div class="date-card reveal">
+        <span class="date-card__day">Fri</span>
+        <span class="date-card__num">07</span>
+        <span class="date-card__month">Aug</span>
+        <span class="date-card__status">3 seats left</span>
+      </div>
+      <div class="date-card reveal">
+        <span class="date-card__day">Fri</span>
+        <span class="date-card__num">14</span>
+        <span class="date-card__month">Aug</span>
+        <span class="date-card__status">open</span>
+      </div>
+      <div class="date-card reveal">
+        <span class="date-card__day">Fri</span>
+        <span class="date-card__num">21</span>
+        <span class="date-card__month">Aug</span>
+        <span class="date-card__status">open</span>
+      </div>
+      <div class="date-card date-card--full reveal">
+        <span class="date-card__day">Fri</span>
+        <span class="date-card__num">28</span>
+        <span class="date-card__month">Aug</span>
+        <span class="date-card__status">harvest supper — full</span>
+      </div>
+    </div>
+    <form class="tform reveal" id="tform" novalidate>
+      <h3 class="tform__title">Ask for chairs</h3>
+      <div class="tform__grid">
+        <div class="tform__field">
+          <label for="tf-name">Your name</label>
+          <input id="tf-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="tform__field">
+          <label for="tf-email">Email</label>
+          <input id="tf-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="tform__field">
+          <label for="tf-friday">Which Friday</label>
+          <select id="tf-friday" name="friday" required>
+            <option value="" selected disabled>choose a supper</option>
+            <option value="07 Aug">Fri 07 Aug — 3 seats left</option>
+            <option value="14 Aug">Fri 14 Aug</option>
+            <option value="21 Aug">Fri 21 Aug</option>
+            <option value="28 Aug" disabled>Fri 28 Aug — harvest supper, full</option>
+          </select>
+        </div>
+        <div class="tform__field">
+          <label for="tf-chairs">Chairs</label>
+          <select id="tf-chairs" name="chairs" required>
+            <option value="" selected disabled>how many</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6 — bring the cousins</option>
+          </select>
+        </div>
+      </div>
+      <p class="tform__error" id="tform-error" role="alert" aria-live="polite"></p>
+      <button class="btn tform__submit" type="submit">Save our chairs</button>
+      <p class="tform__hint"><span class="hand-note">we hold chairs for 48h, then the ducks decide ↝</span></p>
+    </form>
+    <div class="tform__done" id="tform-done" hidden aria-live="polite">
+      <p class="tform__done-line">Chairs saved — see you in the yard.</p>
+      <p class="tform__done-sub">We'll email before the weekend with the where-to-park and what-to-bring (nothing, bring nothing).</p>
+      <span class="hand-note" aria-hidden="true">wellies ready in your size ↝</span>
+    </div>
+  </div>
+</section>
+
+<footer class="visit" id="visit">
+  <div class="visit__inner">
+    <div class="visit__col">
+      <h3 class="visit__brand">Hearth <span class="amp">&amp;</span> Furrow</h3>
+      <p>Lower Vale Farm<br>Wickham Lane, Somerset<br>BA6 8TT</p>
+    </div>
+    <div class="visit__col">
+      <h3>Kitchen hours</h3>
+      <p>Lunch — Thu to Sun, from noon<br>Long table — Fridays, 19:00<br>Farm shop — daily till dusk</p>
+    </div>
+    <div class="visit__col">
+      <h3>Good to know</h3>
+      <p>Dogs yes, heels no.<br>The yard floods in October;<br>we lend wellies in your size.</p>
+    </div>
+  </div>
+  <p class="visit__fine">© MMXXVI Hearth &amp; Furrow · grown, not designed</p>
+</footer>
+
+<a class="portal-return" href="../../index.html" aria-label="Back to Ten Tables portal">⟵ Ten Tables</a>
+
+<script src="main.js"></script>
+</body>
+</html>

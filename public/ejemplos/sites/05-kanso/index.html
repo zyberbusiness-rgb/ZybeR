@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KANSO 簡素 — sushi atelier</title>
+<meta name="description" content="Nine seats. Nineteen pieces. Nothing else.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fafaf7'/%3E%3Crect x='8' y='8' width='16' height='16' fill='%23d93a2b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav__brand" href="#top">KANSO</a>
+  <div class="nav__links">
+    <a href="#evening">The Evening</a>
+    <a href="#counter">The Counter</a>
+    <a href="#seat">A Seat</a>
+  </div>
+</nav>
+
+<aside class="rail rail--right" lang="ja" aria-hidden="true">簡素 — 余白の美</aside>
+<aside class="rail rail--left" lang="ja" aria-hidden="true">鮨 · 職人 · 一期一会</aside>
+
+<header class="hero" id="top">
+  <div class="hero__stack">
+    <span class="hanko" id="hanko" lang="ja" aria-hidden="true">簡素</span>
+    <h1 class="hero__title">KANSO</h1>
+    <p class="hero__def"><em>kanso</em> — simplicity; the elimination of clutter.</p>
+  </div>
+  <figure class="hero__figure">
+    <img src="assets/hero.png" alt="Two pieces of nigiri on a dark slate plate, set on a pale hinoki counter in soft window light">
+    <figcaption>Akami and kohada. The third piece is patience.</figcaption>
+  </figure>
+  <p class="hero__line">
+    <span>Nine seats</span><span class="hero__line-dot" aria-hidden="true"></span>
+    <span>Nineteen pieces</span><span class="hero__line-dot" aria-hidden="true"></span>
+    <span>Nothing else</span>
+  </p>
+</header>
+
+<section class="evening" id="evening">
+  <h2 class="visually-hidden">The evening, in five movements</h2>
+  <p class="evening__intro reveal">The omakase moves as five movements over two hours.<br>Chef Ito decides everything except when you smile.</p>
+
+  <ol class="movements">
+    <li class="movement reveal">
+      <span class="movement__jp" lang="ja">先付</span>
+      <div class="movement__body">
+        <h3>Sakizuke</h3>
+        <p>A single bite to set the temperature of the evening. Often warm, always gone too soon.</p>
+      </div>
+      <span class="movement__count">·1</span>
+    </li>
+    <li class="movement reveal">
+      <span class="movement__jp" lang="ja">握り</span>
+      <div class="movement__body">
+        <h3>Nigiri, first flight</h3>
+        <p>White fish toward red, rice at body temperature, wasabi already where it belongs.</p>
+      </div>
+      <span class="movement__count">·7</span>
+    </li>
+    <li class="movement reveal">
+      <span class="movement__jp" lang="ja">御椀</span>
+      <div class="movement__body">
+        <h3>Owan</h3>
+        <p>A clear broth to reset the palate — dashi drawn this afternoon, nothing added since.</p>
+      </div>
+      <span class="movement__count">·1</span>
+    </li>
+    <li class="movement reveal">
+      <span class="movement__jp" lang="ja">握り</span>
+      <div class="movement__body">
+        <h3>Nigiri, second flight</h3>
+        <p>The richer cuts, the aged ones, the piece Ito has been saving for you specifically.</p>
+      </div>
+      <span class="movement__count">·9</span>
+    </li>
+    <li class="movement reveal">
+      <span class="movement__jp" lang="ja">水物</span>
+      <div class="movement__body">
+        <h3>Mizumono</h3>
+        <p>Fruit at its exact moment, cut once. The evening ends the way it began — simply.</p>
+      </div>
+      <span class="movement__count">·1</span>
+    </li>
+  </ol>
+</section>
+
+<section class="counter" id="counter">
+  <div class="counter__text reveal">
+    <p class="counter__jp" aria-hidden="true">檜</p>
+    <h2>A counter of two-hundred-year hinoki</h2>
+    <p class="counter__body">Planed each morning until it smells faintly of forest. No varnish, no cloth, no menu resting on it. The wood keeps the temperature of the room and the room keeps the temperature of the rice.</p>
+    <p class="counter__note">Chef Morio Ito — twenty-two years at the counter,<br>the last nine of them here.</p>
+  </div>
+  <figure class="counter__figure reveal">
+    <img src="assets/counter.png" alt="The chef's hands pressing nigiri over the pale hinoki counter" loading="lazy">
+  </figure>
+</section>
+
+<section class="seat" id="seat">
+  <div class="seat__inner reveal">
+    <span class="hanko hanko--small" aria-hidden="true">席</span>
+    <h2>A seat at the counter</h2>
+    <dl class="seat__facts">
+      <div><dt>Seating</dt><dd>One, at 19:00 precisely</dd></div>
+      <div><dt>Guests</dt><dd>Nine, never ten</dd></div>
+      <div><dt>Omakase</dt><dd>¥33,000, service included</dd></div>
+      <div><dt>Requests</dt><dd>Allergies only</dd></div>
+    </dl>
+    <a class="seat__link" href="mailto:seat@kanso.jp">seat@kanso.jp</a>
+    <p class="seat__fine">Kagurazaka, Tokyo · closed Sundays and the first Monday of each month</p>
+  </div>
+</section>
+
+<footer class="foot">
+  <p>© MMXXVI KANSO 簡素</p>
+</footer>
+
+<a class="portal-return" href="../../index.html" aria-label="Back to Ten Tables portal">⟵ Ten Tables</a>
+
+<script src="main.js"></script>
+</body>
+</html>

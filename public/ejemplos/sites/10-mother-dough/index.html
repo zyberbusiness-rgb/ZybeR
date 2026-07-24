@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mother Dough — bread, the slow way</title>
+<meta name="description" content="Neighbourhood sourdough bakery. The starter is 68 and her name is Agatha.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f6ebd7'/%3E%3Cellipse cx='16' cy='18' rx='11' ry='8' fill='%23b4622b'/%3E%3Cpath d='M8,15 q3,-2 5,0 M14,13 q3,-2 5,0 M20,15 q3,-2 5,0' stroke='%23f6ebd7' stroke-width='1.6' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="flour" class="flour" aria-hidden="true"></canvas>
+
+<nav class="nav">
+  <a class="nav__brand" href="#top">Mother Dough</a>
+  <div class="nav__links">
+    <a href="#today">Today's bread</a>
+    <a href="#agatha">Meet Agatha</a>
+    <a href="#club">Bread club</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero__copy">
+    <p class="eyebrow reveal">A neighbourhood bakery · corner of Elm &amp; Rye</p>
+    <h1 class="hero__title reveal">Bread,<br>the <em>slow</em> way.</h1>
+    <p class="hero__sub reveal">Everything here is flour, water, salt, and a sourdough starter old enough to have opinions. No yeast in packets, no shortcuts, no bread before its time.</p>
+    <div class="hero__bake reveal" id="bake-chip">
+      <span class="hero__bake-dot" aria-hidden="true"></span>
+      <span id="bake-status">next bake out at 11:30</span>
+    </div>
+  </div>
+  <figure class="hero__figure reveal">
+    <div class="hero__blob">
+      <img src="assets/hero.png" alt="Crusty sourdough loaves dusted with flour on a wooden counter in warm morning light">
+    </div>
+    <figcaption class="hero__caption">the 07:00 bake, photographed at 07:04, sold by 09:00</figcaption>
+  </figure>
+</header>
+
+<section class="today" id="today">
+  <p class="eyebrow reveal">Out of the oven</p>
+  <h2 class="section-title reveal">Today's bread</h2>
+  <p class="today__note reveal">Three bakes a day. When a bake sells out, it's gone — the oven doesn't do encores.</p>
+  <div class="loaves">
+    <article class="loaf reveal" data-bake="7">
+      <span class="loaf__time">out at 07:00</span>
+      <h3>The Daily</h3>
+      <p>Our house sourdough. Blistered crust, custardy crumb, mildly smug.</p>
+      <span class="loaf__price">£4.80</span>
+    </article>
+    <article class="loaf reveal" data-bake="7">
+      <span class="loaf__time">out at 07:00</span>
+      <h3>Seeded Brick</h3>
+      <p>Rye and five seeds. Dense, dark, keeps for a week, votes sensibly.</p>
+      <span class="loaf__price">£5.60</span>
+    </article>
+    <article class="loaf reveal" data-bake="11">
+      <span class="loaf__time">out at 11:30</span>
+      <h3>Olive &amp; Thyme</h3>
+      <p>Kalamatas folded in by hand, thyme from the yard, lunch sorted.</p>
+      <span class="loaf__price">£6.20</span>
+    </article>
+    <article class="loaf reveal" data-bake="11">
+      <span class="loaf__time">out at 11:30</span>
+      <h3>Cheddar Crown</h3>
+      <p>Twelve-month cheddar baked into the scoring. The corners are currency.</p>
+      <span class="loaf__price">£6.80</span>
+    </article>
+    <article class="loaf reveal" data-bake="15">
+      <span class="loaf__time">out at 15:00</span>
+      <h3>Cinnamon Knot</h3>
+      <p>The school-run bake. Butter, cinnamon, cardamom, chaos.</p>
+      <span class="loaf__price">£3.90</span>
+    </article>
+    <article class="loaf reveal" data-bake="15">
+      <span class="loaf__time">out at 15:00</span>
+      <h3>Friday Focaccia</h3>
+      <p>Rosemary, flaky salt, indecent amounts of olive oil. Fridays only, obviously.</p>
+      <span class="loaf__price">£5.20</span>
+    </article>
+  </div>
+</section>
+
+<section class="agatha" id="agatha">
+  <div class="agatha__inner">
+    <div class="agatha__jar reveal" aria-hidden="true">
+      <div class="jar">
+        <div class="jar__lid"></div>
+        <div class="jar__glass">
+          <div class="jar__dough">
+            <span class="bubble b1"></span>
+            <span class="bubble b2"></span>
+            <span class="bubble b3"></span>
+            <span class="bubble b4"></span>
+            <span class="bubble b5"></span>
+          </div>
+        </div>
+        <p class="jar__label">AGATHA</p>
+      </div>
+    </div>
+    <div class="agatha__text">
+      <p class="eyebrow eyebrow--light reveal">The mother herself</p>
+      <h2 class="section-title section-title--light reveal">Meet Agatha</h2>
+      <p class="agatha__body reveal">Every loaf in this bakery descends from one jar of starter, begun by Nan Iris in 1958 and fed twice a day ever since. She has outlived four ovens, two premises, and every fad diet. She dislikes cold snaps and being talked about in the third person.</p>
+      <dl class="agatha__stats">
+        <div class="astat reveal"><dt>Age</dt><dd id="agatha-age">67 years</dd></div>
+        <div class="astat reveal"><dt>Last fed</dt><dd id="agatha-fed">3 hours ago</dd></div>
+        <div class="astat reveal"><dt>Mood</dt><dd id="agatha-mood">bubbling nicely</dd></div>
+        <div class="astat reveal"><dt>Descendants</dt><dd>every loaf since '58</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="hands">
+  <figure class="hands__figure reveal">
+    <img src="assets/hands.png" alt="Flour-dusted hands kneading dough on a wooden table in golden morning light">
+  </figure>
+  <blockquote class="hands__quote reveal">
+    <p>“You don't knead dough into shape. You suggest, repeatedly, and at four in the morning it finally agrees.”</p>
+    <cite>— Wren, head baker, feeding Agatha since 2009</cite>
+  </blockquote>
+</section>
+
+<footer class="club" id="club">
+  <div class="club__inner">
+    <p class="eyebrow reveal">The bread club</p>
+    <h2 class="section-title reveal">A loaf with your<br>name on it</h2>
+    <p class="club__body reveal">Members get a loaf held back from every bake, a paper bag with their name in pencil, and first refusal on the Friday focaccia. £22 a month, cancel whenever, Agatha won't take it personally (she will).</p>
+    <a class="btn reveal" href="mailto:crumbs@motherdough.bakery">Join the club — crumbs@motherdough.bakery</a>
+    <div class="club__info reveal">
+      <p>Tue–Sun 07:00 until the bread runs out · closed Mondays (Agatha's day off)</p>
+      <p>© MMXXVI Mother Dough · powered by a 68-year-old jar</p>
+    </div>
+  </div>
+</footer>
+
+<a class="portal-return" href="../../index.html" aria-label="Back to Ten Tables portal">⟵ Ten Tables</a>
+
+<script src="main.js"></script>
+</body>
+</html>

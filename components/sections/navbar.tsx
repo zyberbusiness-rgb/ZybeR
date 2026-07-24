@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { Menu, X, LayoutGrid } from "lucide-react";
 import { buttonClasses } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -65,7 +65,17 @@ export function Navbar() {
             ))}
           </nav>
 
-          <div className="hidden md:block">
+          <div className="hidden md:flex items-center gap-3">
+            <a
+              href="/ejemplos/index.html"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Ver ejemplos de sitios web"
+              title="Ver ejemplos"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/10 text-foreground/70 transition-colors hover:border-purple-500/50 hover:text-purple-300"
+            >
+              <LayoutGrid size={17} />
+            </a>
             <a href="#contacto" className={buttonClasses("primary", "sm")}>
               Reservar llamada
             </a>
@@ -101,6 +111,16 @@ export function Navbar() {
                   {link.label}
                 </a>
               ))}
+              <a
+                href="/ejemplos/index.html"
+                target="_blank"
+                rel="noreferrer"
+                onClick={() => setOpen(false)}
+                className="flex items-center gap-3 rounded-xl px-4 py-3 text-sm font-medium text-foreground/80 hover:bg-white/5 hover:text-white transition-colors"
+              >
+                <LayoutGrid size={17} className="text-purple-400" />
+                Ver ejemplos
+              </a>
               <a
                 href="#contacto"
                 onClick={() => setOpen(false)}

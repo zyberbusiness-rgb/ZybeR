@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VERRE — Menu Dégustation · Paris</title>
+<meta name="description" content="Restaurant Verre. Twelve seats. Nine courses. One evening.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0d0b'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='20' fill='%23c2a36b' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Primary">
+  <a class="nav__brand" href="#top">VERRE</a>
+  <div class="nav__links">
+    <a href="#philosophie">Philosophie</a>
+    <a href="#menu">Le Menu</a>
+    <a href="#chef">Le Chef</a>
+    <a class="nav__cta" href="#reserver">Réserver</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero__image" aria-hidden="true"></div>
+  <div class="hero__veil" aria-hidden="true"></div>
+  <div class="hero__frame" aria-hidden="true"></div>
+  <div class="hero__content">
+    <p class="hero__eyebrow"><span>Paris III<sup>e</sup></span><span class="dot"></span><span>Douze couverts</span></p>
+    <h1 class="hero__title" aria-label="Verre"><span>V</span><span>E</span><span>R</span><span>R</span><span>E</span></h1>
+    <p class="hero__sub">Nine courses. One evening. Nothing else.</p>
+  </div>
+  <a class="hero__scroll" href="#philosophie" aria-label="Scroll to philosophy">
+    <span class="hero__scroll-line" aria-hidden="true"></span>
+    <span class="hero__scroll-text">Descendre</span>
+  </a>
+</header>
+
+<section class="philosophie" id="philosophie">
+  <div class="philosophie__inner">
+    <p class="eyebrow reveal">La philosophie</p>
+    <h2 class="philosophie__pull reveal">A dish should be <em>transparent</em> — you look through it and see the season standing there.</h2>
+    <div class="philosophie__cols">
+      <p class="reveal has-dropcap">Verre holds twelve seats around a single kitchen. There is no menu to choose from, no substitutions, no second sitting. Each evening the brigade cooks once, for everyone, and the meal moves like a piece of chamber music — nine movements, tuned to what the market allowed that morning.</p>
+      <p class="reveal">We buy from eleven growers, one boat, and a man who only sells butter. The cellar leans Burgundian; the bread is baked at four in the afternoon so it is still warm at eight. What we cannot make honest, we leave out. This has kept the menu short for nine years.</p>
+    </div>
+    <div class="philosophie__facts reveal">
+      <div><span class="fact-num">12</span><span class="fact-label">couverts</span></div>
+      <div><span class="fact-num">IX</span><span class="fact-label">services</span></div>
+      <div><span class="fact-num">1</span><span class="fact-label">sitting, 20h00</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="menu__head">
+    <p class="eyebrow eyebrow--gold reveal">Menu dégustation</p>
+    <h2 class="menu__title reveal">This evening,<br><em>in nine services</em></h2>
+    <p class="menu__note reveal">The menu changes with the market. This is tonight's — 285 € · accord mets &amp; vins 165 €</p>
+  </div>
+
+  <div class="menu__body">
+    <div class="menu__line" aria-hidden="true"><span class="menu__line-progress"></span></div>
+    <div class="menu__rail" aria-hidden="true">
+      <div class="menu__indicator"><span id="course-current">I</span><span class="menu__indicator-sep"></span><span>IX</span></div>
+    </div>
+
+    <ol class="courses">
+      <li class="course" data-numeral="I">
+        <span class="course__numeral">I</span>
+        <div class="course__text">
+          <h3 class="course__name">Amuse-bouche</h3>
+          <p class="course__desc">A warm gougère, comté aged thirty months, black pepper honey.</p>
+          <p class="course__pairing">Champagne · Ulysse Collin, Les Maillons</p>
+        </div>
+      </li>
+      <li class="course" data-numeral="II">
+        <span class="course__numeral">II</span>
+        <div class="course__text">
+          <h3 class="course__name">Huître</h3>
+          <p class="course__desc">Gillardeau oyster, frozen cucumber, oyster-leaf, rye vinegar.</p>
+          <p class="course__pairing">Muscadet · Domaine de la Pépière, Clisson</p>
+        </div>
+      </li>
+      <li class="course" data-numeral="III">
+        <span class="course__numeral">III</span>
+        <div class="course__text">
+          <h3 class="course__name">Coquille Saint-Jacques</h3>
+          <p class="course__desc">Hand-dived scallop seared in beurre noisette, gold leaf, chive oil, its own roe.</p>
+          <p class="course__pairing">Chablis 1er Cru · Montée de Tonnerre, Raveneau</p>
+        </div>
+      </li>
+      <li class="course" data-numeral="IV">
+        <span class="course__numeral">IV</span>
+        <div class="course__text">
+          <h3 class="course__name">Langoustine</h3>
+          <p class="course__desc">Breton langoustine barely poached, sauce of its shells, tarragon.</p>
+          <p class="course__pairing">Meursault · Les Narvaux, Boisson-Vadot</p>
+        </div>
+      </li>
+      <li class="course" data-numeral="V">
+        <span class="course__numeral">V</span>
+        <div class="course__text">
+          <h3 class="course__name">Turbot</h3>
+          <p class="course__desc">Line-caught turbot on the bone, champagne beurre blanc, caviar oscietre.</p>
+          <p class="course__pairing">Puligny-Montrachet · Les Combettes, Leflaive</p>
+        </div>
+      </li>
+      <li class="course" data-numeral="VI">
+        <span class="course__numeral">VI</span>
+        <div class="course__text">
+          <h3 class="course__name">Pigeon</h3>
+          <p class="course__desc">Racan pigeon roasted on hay, beetroot, blackcurrant leaf, jus corsé.</p>
+          <p class="course__pairing">Vosne-Romanée · Aux Réas, Michel Gros</p>
+        </div>
+      </li>
+      <li class="course" data-numeral="VII">
+        <span class="course__numeral">VII</span>
+        <div class="course__text">
+          <h3 class="course__name">Fromage</h3>
+          <p class="course__desc">One cheese, at its exact moment — this week, a Mont d'Or spooned warm.</p>
+          <p class="course__pairing">Vin Jaune · Château-Chalon, Berthet-Bondet</p>
+        </div>
+      </li>
+      <li class="course" data-numeral="VIII">
+        <span class="course__numeral">VIII</span>
+        <div class="course__text">
+          <h3 class="course__name">Pré-dessert</h3>
+          <p class="course__desc">Frozen verbena, raw cream, olive oil pressed this autumn.</p>
+          <p class="course__pairing">—</p>
+        </div>
+      </li>
+      <li class="course" data-numeral="IX">
+        <span class="course__numeral">IX</span>
+        <div class="course__text">
+          <h3 class="course__name">Dessert</h3>
+          <p class="course__desc">Dark chocolate and smoked salt, praline of last year's walnuts, fig leaf ice cream.</p>
+          <p class="course__pairing">Maury · Mas Amiel, Vintage</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="signatures" id="signatures">
+  <div class="signatures__inner">
+    <p class="eyebrow eyebrow--gold reveal">La carte du salon</p>
+    <h2 class="signatures__title reveal">Trois signatures,<br><em>servies à part</em></h2>
+    <p class="signatures__note reveal">For those waiting at the salon — or those who cannot wait a month for a chair.</p>
+    <div class="signatures__grid">
+      <figure class="sig reveal">
+        <div class="sig__frame"><img src="assets/dish-huitre.png" alt="Gillardeau oyster on crushed ice with frozen cucumber and rye vinegar" loading="lazy"></div>
+        <figcaption>
+          <span class="sig__row"><span class="sig__name">Huître Gillardeau</span><span class="sig__dots" aria-hidden="true"></span><span class="sig__price">24&nbsp;€</span></span>
+          <span class="sig__desc">Frozen cucumber, oyster-leaf, rye vinegar.</span>
+        </figcaption>
+      </figure>
+      <figure class="sig reveal">
+        <div class="sig__frame"><img src="assets/dish-langoustine.png" alt="Poached Breton langoustine tail with shellfish jus and tarragon" loading="lazy"></div>
+        <figcaption>
+          <span class="sig__row"><span class="sig__name">Langoustine</span><span class="sig__dots" aria-hidden="true"></span><span class="sig__price">38&nbsp;€</span></span>
+          <span class="sig__desc">Barely poached, sauce of its shells, tarragon.</span>
+        </figcaption>
+      </figure>
+      <figure class="sig reveal">
+        <div class="sig__frame"><img src="assets/dish-pigeon.png" alt="Roasted Racan pigeon breast with beetroot and blackcurrant" loading="lazy"></div>
+        <figcaption>
+          <span class="sig__row"><span class="sig__name">Pigeon de Racan</span><span class="sig__dots" aria-hidden="true"></span><span class="sig__price">46&nbsp;€</span></span>
+          <span class="sig__desc">Roasted on hay, beetroot, blackcurrant leaf.</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="chef" id="chef">
+  <div class="chef__inner chef__inner--split">
+    <figure class="chef__portrait reveal">
+      <img src="assets/chef.png" alt="Chef Élise Maren in chef whites, arms crossed, lit against a dark kitchen" loading="lazy">
+    </figure>
+    <div class="chef__textcol">
+      <p class="eyebrow reveal">Le chef</p>
+      <blockquote class="chef__quote reveal">
+        <p>“I cook nine plates a night. If one of them is merely good, I have failed eleven people and myself.”</p>
+        <cite><span class="chef__name">Élise Maren</span><span class="chef__role">Chef &amp; propriétaire — two Michelin stars</span></cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<footer class="reserve" id="reserver">
+  <div class="reserve__inner">
+    <p class="eyebrow eyebrow--gold reveal">Réservations</p>
+    <h2 class="reserve__title reveal">Twelve chairs,<br><em>set at eight</em></h2>
+    <div class="reserve__grid reveal">
+      <div>
+        <h3>Adresse</h3>
+        <p>9 rue de Montmorency<br>75003 Paris</p>
+      </div>
+      <div>
+        <h3>Horaires</h3>
+        <p>Mardi — Samedi<br>Une seule assise, 20h00</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p><a href="mailto:table@verre.paris">table@verre.paris</a><br>+33 1 42 71 09 09</p>
+      </div>
+      <div>
+        <h3>Vestiaire</h3>
+        <p>Jackets welcome, never required.<br>Allergies: tell us when booking.</p>
+      </div>
+    </div>
+    <form class="rform reveal" id="rform" novalidate>
+      <h3 class="rform__title">Demander une table</h3>
+      <div class="rform__grid">
+        <div class="rform__field">
+          <label for="rf-name">Nom</label>
+          <input id="rf-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="rform__field">
+          <label for="rf-email">Email</label>
+          <input id="rf-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="rform__field">
+          <label for="rf-date">Date</label>
+          <input id="rf-date" name="date" type="date" required>
+        </div>
+        <div class="rform__field">
+          <label for="rf-guests">Couverts</label>
+          <select id="rf-guests" name="guests" required>
+            <option value="" selected disabled>—</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+          </select>
+        </div>
+        <div class="rform__field rform__field--wide">
+          <label for="rf-notes">Allergies &amp; notes <span class="rform__opt">(facultatif)</span></label>
+          <input id="rf-notes" name="notes" type="text">
+        </div>
+      </div>
+      <p class="rform__error" id="rform-error" role="alert" aria-live="polite"></p>
+      <button class="rform__submit" type="submit">Envoyer la demande<span aria-hidden="true"> —</span></button>
+      <p class="rform__hint">Une seule assise, 20h00 · réponse avant midi le lendemain</p>
+    </form>
+    <div class="rform__done" id="rform-done" hidden aria-live="polite">
+      <p class="rform__done-line">Votre demande est partie.</p>
+      <p class="rform__done-sub">Nous répondons avant midi — si la salle est pleine, nous proposons toujours une autre soirée.</p>
+    </div>
+    <p class="reserve__fine">Bookings open on the first of each month for the month following. © Verre MMXXVI</p>
+  </div>
+</footer>
+
+<a class="portal-return" href="../../index.html" aria-label="Back to Ten Tables portal">⟵ Ten Tables</a>
+
+<script src="main.js"></script>
+</body>
+</html>

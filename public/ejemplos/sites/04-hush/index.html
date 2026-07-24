@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HUSH — behind the flower shop</title>
+<meta name="description" content="A bar that isn't there. Say nothing, drink well.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Monoton&family=Poiret+One&family=Montserrat:ital,wght@0,300;0,400;0,500;1,300&family=Cormorant:ital@1&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2307130e'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='19' fill='%23ff5e9a' text-anchor='middle'%3E✿%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="gated">
+
+<!-- ======= THE DOOR ======= -->
+<div class="gate" id="gate">
+  <div class="gate__door gate__door--left" aria-hidden="true"></div>
+  <div class="gate__door gate__door--right" aria-hidden="true"></div>
+  <div class="gate__content">
+    <p class="gate__mark">PETAL <span>&amp;</span> STEM</p>
+    <button class="knock" id="knock" type="button" aria-label="Hold to knock">
+      <svg class="knock__ring" viewBox="0 0 132 132" aria-hidden="true">
+        <circle class="knock__track" cx="66" cy="66" r="59"/>
+        <circle class="knock__fill" cx="66" cy="66" r="59"/>
+      </svg>
+      <span class="knock__core" aria-hidden="true"></span>
+      <span class="knock__label">Hold<br><em>to knock</em></span>
+    </button>
+    <p class="gate__status" id="knock-status" aria-live="polite">&nbsp;</p>
+    <button class="gate__skip" id="skip" type="button">I know the doorman ⟶</button>
+  </div>
+</div>
+
+<!-- ======= INSIDE ======= -->
+<div class="inside" id="inside">
+
+  <nav class="nav">
+    <a class="nav__brand" href="#top">H</a>
+    <div class="nav__links">
+      <a href="#whisper">The Whisper List</a>
+      <a href="#rules">House Rules</a>
+      <a href="#find">The Flower Shop</a>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__smoke" aria-hidden="true"></div>
+    <div class="hero__content">
+      <h1 class="hero__sign" aria-label="Hush">HUSH</h1>
+      <p class="hero__tag">Say nothing. <em>Drink well.</em></p>
+      <p class="hero__hours">21:00 — 03:00 · six nights · never Sundays</p>
+    </div>
+  </header>
+
+  <section class="whisper" id="whisper">
+    <header class="whisper__head">
+      <p class="deco-eyebrow reveal">No 1 — The Whisper List</p>
+      <h2 class="section-title reveal">Cocktails we<br>never printed</h2>
+      <p class="whisper__note reveal">Run your glove over a name. The doorman redacts the rest.</p>
+    </header>
+
+    <ul class="drinks">
+      <li class="drink reveal" tabindex="0">
+        <div class="drink__row">
+          <h3 class="drink__name">The Alibi</h3>
+          <span class="drink__dots" aria-hidden="true"></span>
+          <span class="drink__price">17</span>
+        </div>
+        <p class="drink__desc"><span class="redacted">Rye washed in brown butter,</span> <span class="redacted">amaro,</span> <span class="redacted">a whisper of smoked fig.</span> Stirred until nobody remembers.</p>
+      </li>
+      <li class="drink reveal" tabindex="0">
+        <div class="drink__row">
+          <h3 class="drink__name">Midnight Rose</h3>
+          <span class="drink__dots" aria-hidden="true"></span>
+          <span class="drink__price">18</span>
+        </div>
+        <p class="drink__desc"><span class="redacted">Gin, rose from the shop upstairs,</span> <span class="redacted">lychee, champagne acid.</span> Ask for it and the florist smiles.</p>
+      </li>
+      <li class="drink reveal" tabindex="0">
+        <div class="drink__row">
+          <h3 class="drink__name">Green Velvet</h3>
+          <span class="drink__dots" aria-hidden="true"></span>
+          <span class="drink__price">16</span>
+        </div>
+        <p class="drink__desc"><span class="redacted">Chartreuse, snap peas, lime leaf,</span> <span class="redacted">flor de caña.</span> The colour of the booths, the mood of the band.</p>
+      </li>
+      <li class="drink reveal" tabindex="0">
+        <div class="drink__row">
+          <h3 class="drink__name">The Unlisted</h3>
+          <span class="drink__dots" aria-hidden="true"></span>
+          <span class="drink__price">—</span>
+        </div>
+        <p class="drink__desc"><span class="redacted">Whatever the bartender is thinking about</span> <span class="redacted">at the moment you sit down.</span> Price depends on the story you trade.</p>
+      </li>
+      <li class="drink reveal" tabindex="0">
+        <div class="drink__row">
+          <h3 class="drink__name">Last Waltz</h3>
+          <span class="drink__dots" aria-hidden="true"></span>
+          <span class="drink__price">19</span>
+        </div>
+        <p class="drink__desc"><span class="redacted">Cognac, black cherry, bitter walnut,</span> <span class="redacted">cigar-leaf tincture.</span> Served only after one in the morning.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="rules" id="rules">
+    <div class="rules__inner">
+      <p class="deco-eyebrow reveal">No 2 — House Rules</p>
+      <h2 class="section-title reveal">Three rules,<br>kindly kept</h2>
+      <ol class="rules__list">
+        <li class="reveal"><span class="rules__num">I</span><div><h3>No photographs</h3><p>The room is candlelit for a reason. What happens at the bar stays beautifully unproven.</p></div></li>
+        <li class="reveal"><span class="rules__num">II</span><div><h3>No names</h3><p>First names invented at the door are honoured all night. The doorman has been "Charles" since 1927.</p></div></li>
+        <li class="reveal"><span class="rules__num">III</span><div><h3>No hurry</h3><p>Nothing here is quick — not the stir, not the band, not the goodbye. Last orders are a rumour.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="find" id="find">
+    <div class="find__inner">
+      <p class="deco-eyebrow reveal">No 3 — Finding Us</p>
+      <h2 class="section-title reveal">Enter through<br>the flower shop</h2>
+      <figure class="find__media reveal">
+        <img src="assets/florist.png" alt="A flower shop storefront at night, buckets of roses on the pavement and a neon rose sign glowing above the door" loading="lazy">
+        <figcaption>Petal &amp; Stem, photographed around closing. Or opening.</figcaption>
+      </figure>
+      <div class="find__grid">
+        <div class="find__step reveal">
+          <span class="find__marker">✿</span>
+          <p>Find <strong>Petal &amp; Stem</strong>, the florist on Greenwood Row that never seems to close.</p>
+        </div>
+        <div class="find__step reveal">
+          <span class="find__marker">✿</span>
+          <p>Ask the florist for <strong>the midnight rose</strong>. She will point out that roses sleep at night.</p>
+        </div>
+        <div class="find__step reveal">
+          <span class="find__marker">✿</span>
+          <p>Insist, politely. The cooler door at the back is heavier than any cooler needs to be.</p>
+        </div>
+      </div>
+      <p class="find__fine reveal">Bookings — none taken. Capacity — forty-one, one of whom is the band.<br>If the rose light above the shop is off, we are not there. We are often not there.</p>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p class="foot__sign">H</p>
+    <p class="foot__line">© MMXXVI — this website does not exist, and neither do we</p>
+  </footer>
+
+</div>
+
+<a class="portal-return" href="../../index.html" aria-label="Back to Ten Tables portal">⟵ Ten Tables</a>
+
+<script src="main.js"></script>
+</body>
+</html>

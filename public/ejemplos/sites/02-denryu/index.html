@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DENRYŪ 電流ラーメン — Night Ramen Terminal</title>
+<meta name="description" content="Electric ramen. Open 22:00–05:00. Find the alley.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=Share+Tech+Mono&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2305070e'/%3E%3Ctext x='16' y='24' font-family='sans-serif' font-weight='900' font-size='18' fill='%23ff2d95' text-anchor='middle'%3E電%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="boot" id="boot" aria-hidden="true">
+  <pre class="boot__text" id="boot-text"></pre>
+</div>
+
+<canvas id="rain" class="rain" aria-hidden="true"></canvas>
+<div class="scanlines" aria-hidden="true"></div>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>営業中 OPEN 22:00 — 05:00</span><span class="tick-sep">◉</span>
+    <span>TONKOTSU.EXE LOADED</span><span class="tick-sep">◉</span>
+    <span>NO RESERVATIONS — STAND IN THE RAIN</span><span class="tick-sep">◉</span>
+    <span>替え玉 KAEDAMA ¥200</span><span class="tick-sep">◉</span>
+    <span>CASH ▸ CARD ▸ CRYPTO(NO)</span><span class="tick-sep">◉</span>
+    <span>営業中 OPEN 22:00 — 05:00</span><span class="tick-sep">◉</span>
+    <span>TONKOTSU.EXE LOADED</span><span class="tick-sep">◉</span>
+    <span>NO RESERVATIONS — STAND IN THE RAIN</span><span class="tick-sep">◉</span>
+    <span>替え玉 KAEDAMA ¥200</span><span class="tick-sep">◉</span>
+    <span>CASH ▸ CARD ▸ CRYPTO(NO)</span><span class="tick-sep">◉</span>
+  </div>
+</div>
+
+<nav class="nav">
+  <a class="nav__brand glitch-hover" href="#top" data-text="DENRYŪ">DENRYŪ</a>
+  <div class="nav__links">
+    <a href="#bowls">[ BOWLS ]</a>
+    <a href="#toppings">[ MODS ]</a>
+    <a href="#alley">[ FIND US ]</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero__kata" aria-hidden="true">
+    <span class="neon-flicker">ラ</span><span>ー</span><span class="neon-flicker-2">メ</span><span>ン</span>
+  </div>
+  <div class="hero__main">
+    <p class="hero__proto">DENRYŪ://night-kitchen_v4.2 <span class="cursor-blink">▮</span></p>
+    <h1 class="hero__title">
+      <span class="hero__title-jp">電流</span>
+      <span class="hero__title-en glitch" data-text="DENRYŪ">DENRYŪ</span>
+    </h1>
+    <p class="hero__tag">High-voltage tonkotsu for the hours the city pretends not to have.</p>
+    <div class="hero__meta">
+      <span class="badge badge--open"><span class="badge-dot"></span>OPEN 22:00—05:00</span>
+      <span class="badge">SHIBUYA UNDERPASS · GATE 7</span>
+    </div>
+    <a class="hero__cta" href="#bowls">INSERT COIN ▸ SELECT BOWL</a>
+  </div>
+  <figure class="hero__crt">
+    <div class="hero__crt-frame">
+      <img src="assets/hero.png" alt="Steaming neon-lit bowl of tonkotsu ramen on a chrome counter" loading="eager">
+      <div class="hero__crt-glare" aria-hidden="true"></div>
+      <span class="steam steam--1" aria-hidden="true"></span>
+      <span class="steam steam--2" aria-hidden="true"></span>
+      <span class="steam steam--3" aria-hidden="true"></span>
+    </div>
+    <figcaption class="hero__crt-label">LIVE FEED — COUNTER_CAM_02</figcaption>
+  </figure>
+</header>
+
+<section class="bowls" id="bowls">
+  <header class="section-head">
+    <p class="section-head__sub">// CHARACTER SELECT</p>
+    <h2 class="section-head__title">SELECT<span class="hl-magenta">_</span>YOUR<span class="hl-cyan">_</span>BOWL</h2>
+  </header>
+
+  <div class="bowl-grid">
+    <article class="bowl" tabindex="0">
+      <div class="bowl__photo"><img src="assets/bowl-tonkotsu.png" alt="Tonkotsu ramen bowl with chashu and ajitama under neon light" loading="lazy"></div>
+      <div class="bowl__head">
+        <span class="bowl__code">TK-01</span>
+        <span class="bowl__price">¥1,280</span>
+      </div>
+      <h3 class="bowl__name glitch-hover" data-text="TONKOTSU OVERDRIVE">TONKOTSU OVERDRIVE</h3>
+      <p class="bowl__jp">豚骨オーバードライブ</p>
+      <p class="bowl__desc">18-hour pork bone broth, chashu torched to order, ajitama, black garlic mayu oil.</p>
+      <div class="bowl__stats">
+        <div class="stat"><span class="stat__label">RICH</span><span class="stat__bar"><i style="--v:95%"></i></span></div>
+        <div class="stat"><span class="stat__label">HEAT</span><span class="stat__bar"><i style="--v:30%"></i></span></div>
+        <div class="stat"><span class="stat__label">UMAMI</span><span class="stat__bar"><i style="--v:90%"></i></span></div>
+      </div>
+    </article>
+
+    <article class="bowl" tabindex="0">
+      <div class="bowl__photo"><img src="assets/bowl-shoyu.png" alt="Clear golden shoyu ramen with menma and yuzu" loading="lazy"></div>
+      <div class="bowl__head">
+        <span class="bowl__code">SY-02</span>
+        <span class="bowl__price">¥1,150</span>
+      </div>
+      <h3 class="bowl__name glitch-hover" data-text="SHOYU PROTOCOL">SHOYU PROTOCOL</h3>
+      <p class="bowl__jp">醤油プロトコル</p>
+      <p class="bowl__desc">Clear chicken-dashi double soup, three-year shoyu tare, yuzu zest, menma.</p>
+      <div class="bowl__stats">
+        <div class="stat"><span class="stat__label">RICH</span><span class="stat__bar"><i style="--v:55%"></i></span></div>
+        <div class="stat"><span class="stat__label">HEAT</span><span class="stat__bar"><i style="--v:10%"></i></span></div>
+        <div class="stat"><span class="stat__label">UMAMI</span><span class="stat__bar"><i style="--v:85%"></i></span></div>
+      </div>
+    </article>
+
+    <article class="bowl" tabindex="0">
+      <div class="bowl__photo"><img src="assets/bowl-miso.png" alt="Miso ramen with roasted corn and burnt butter" loading="lazy"></div>
+      <div class="bowl__head">
+        <span class="bowl__code">MS-03</span>
+        <span class="bowl__price">¥1,220</span>
+      </div>
+      <h3 class="bowl__name glitch-hover" data-text="MISO STATIC">MISO STATIC</h3>
+      <p class="bowl__jp">味噌スタティック</p>
+      <p class="bowl__desc">Red-white miso blend, roasted corn, burnt butter, wok-fired bean sprouts.</p>
+      <div class="bowl__stats">
+        <div class="stat"><span class="stat__label">RICH</span><span class="stat__bar"><i style="--v:75%"></i></span></div>
+        <div class="stat"><span class="stat__label">HEAT</span><span class="stat__bar"><i style="--v:25%"></i></span></div>
+        <div class="stat"><span class="stat__label">UMAMI</span><span class="stat__bar"><i style="--v:80%"></i></span></div>
+      </div>
+    </article>
+
+    <article class="bowl bowl--danger" tabindex="0">
+      <div class="bowl__photo"><img src="assets/bowl-tantan.png" alt="Fiery red vegan tantan ramen with chili crisp and smoked tofu" loading="lazy"></div>
+      <div class="bowl__head">
+        <span class="bowl__code">KP-04</span>
+        <span class="bowl__price">¥1,350</span>
+      </div>
+      <h3 class="bowl__name glitch-hover" data-text="KERNEL PANIC">KERNEL PANIC</h3>
+      <p class="bowl__jp">カーネルパニック 🌶</p>
+      <p class="bowl__desc">Vegan tantan. Sichuan chili crisp, sesame broth, smoked tofu, numbing pepper.</p>
+      <div class="bowl__stats">
+        <div class="stat"><span class="stat__label">RICH</span><span class="stat__bar"><i style="--v:60%"></i></span></div>
+        <div class="stat"><span class="stat__label">HEAT</span><span class="stat__bar stat__bar--hot"><i style="--v:100%"></i></span></div>
+        <div class="stat"><span class="stat__label">UMAMI</span><span class="stat__bar"><i style="--v:70%"></i></span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="mods" id="toppings">
+  <header class="section-head">
+    <p class="section-head__sub">// LOADOUT</p>
+    <h2 class="section-head__title">INSTALL<span class="hl-magenta">_</span>MODS</h2>
+  </header>
+  <div class="mods__keys">
+    <button class="key" type="button">+ AJITAMA <span>¥150</span></button>
+    <button class="key" type="button">+ CHASHU ×2 <span>¥300</span></button>
+    <button class="key" type="button">+ NORI ARRAY <span>¥100</span></button>
+    <button class="key" type="button">+ CORN.SYS <span>¥100</span></button>
+    <button class="key" type="button">+ BUTTER PATCH <span>¥120</span></button>
+    <button class="key" type="button">+ KAEDAMA <span>¥200</span></button>
+    <button class="key key--danger" type="button">+ HEAT ×10 <span>FREE / FATAL</span></button>
+  </div>
+  <p class="mods__note" id="mods-readout">▸ SELECT MODULES TO PREVIEW LOADOUT COST</p>
+</section>
+
+<section class="alley" id="alley">
+  <div class="alley__box">
+    <p class="alley__label">// COORDINATES</p>
+    <h2 class="alley__title">FIND THE ALLEY</h2>
+    <pre class="alley__terminal" id="alley-terminal">&gt; locating DENRYŪ …
+&gt; 35.6595° N, 139.7005° E
+&gt; Shibuya underpass, gate 7, follow the pink glow
+&gt; look for the vending machine that only sells one thing
+&gt; knock twice. door is never locked, only shy.
+&gt; open 22:00—05:00 · closed when it isn't raining somewhere</pre>
+    <div class="alley__badges">
+      <span class="badge">NO BOOKINGS</span>
+      <span class="badge">12 STOOLS</span>
+      <span class="badge badge--open"><span class="badge-dot"></span>SLURP LOUDLY</span>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <p class="foot__logo glitch" data-text="電流">電流</p>
+  <p class="foot__line">DENRYŪ NIGHT KITCHEN — no phone. no site updates. the broth is the changelog.</p>
+  <p class="foot__fine">© MMXXVI DENRYŪ · pixels fried nightly</p>
+</footer>
+
+<a class="portal-return" href="../../index.html" aria-label="Back to Ten Tables portal">⟵ TEN_TABLES</a>
+
+<script src="main.js"></script>
+</body>
+</html>

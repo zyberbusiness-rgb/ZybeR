@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MERIDIAN — a house you read from the sky</title>
+<meta name="description" content="A landmark single-storey residence on the Harbour Mile. Scroll and the house opens into its plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@200;300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f2efe8'/%3E%3Crect x='6' y='6' width='20' height='20' fill='none' stroke='%2323262d' stroke-width='2'/%3E%3Cline x1='16' y1='6' x2='16' y2='26' stroke='%2323262d' stroke-width='1.4'/%3E%3Cline x1='6' y1='17' x2='16' y2='17' stroke='%2323262d' stroke-width='1.4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav__brand" href="#top">MERIDIAN</a>
+  <div class="nav__links">
+    <a href="#tour">The house</a>
+    <a href="#interiors">Interiors</a>
+    <a href="#grounds">The grounds</a>
+    <a class="nav__cta" href="#enquire">Register interest</a>
+  </div>
+</nav>
+
+<!-- ===================== THE MORPH: photo -> floor plan ===================== -->
+<section class="tour" id="tour">
+  <div class="tour__sticky" id="top">
+    <div class="tour__stage">
+
+      <figure class="tour__photo" id="tour-photo">
+        <img src="assets/villa.png" alt="A modern single-storey villa at golden hour, glass walls, wood and stone, on a lawn">
+      </figure>
+
+      <div class="tour__paper" aria-hidden="true"></div>
+
+      <div class="tour__plan" id="tour-plan">
+        <svg class="plan" viewBox="0 0 1000 640" role="img" aria-label="Floor plan of the villa">
+          <!-- walls (draw themselves) -->
+          <g class="plan__walls">
+            <rect x="60" y="40" width="880" height="480" rx="2" pathLength="1"/>
+            <line x1="340" y1="40"  x2="340" y2="520" pathLength="1"/>
+            <line x1="660" y1="40"  x2="660" y2="520" pathLength="1"/>
+            <line x1="340" y1="135" x2="660" y2="135" pathLength="1"/>
+            <line x1="60"  y1="270" x2="340" y2="270" pathLength="1"/>
+            <line x1="60"  y1="330" x2="340" y2="330" pathLength="1"/>
+            <line x1="660" y1="235" x2="940" y2="235" pathLength="1"/>
+            <line x1="660" y1="430" x2="940" y2="430" pathLength="1"/>
+          </g>
+
+          <!-- terrace, doors, windows, furniture (fade in) -->
+          <g class="plan__detail">
+            <!-- terrace -->
+            <rect class="plan__terrace" x="340" y="520" width="600" height="66"/>
+            <!-- door swings -->
+            <path class="plan__door" d="M470 135 A40 40 0 0 1 510 175"/>
+            <path class="plan__door" d="M340 210 A38 38 0 0 0 378 248"/>
+            <path class="plan__door" d="M340 400 A38 38 0 0 1 378 362"/>
+            <path class="plan__door" d="M660 150 A38 38 0 0 1 622 188"/>
+            <path class="plan__door" d="M660 330 A38 38 0 0 0 622 368"/>
+            <path class="plan__door" d="M820 430 A34 34 0 0 1 786 464"/>
+            <!-- glass wall openings (garden side, double lines) -->
+            <g class="plan__glass">
+              <line x1="360" y1="520" x2="500" y2="520"/><line x1="360" y1="514" x2="500" y2="514"/>
+              <line x1="520" y1="520" x2="640" y2="520"/><line x1="520" y1="514" x2="640" y2="514"/>
+              <line x1="700" y1="520" x2="900" y2="520"/><line x1="700" y1="514" x2="900" y2="514"/>
+            </g>
+            <!-- furniture -->
+            <g class="plan__furn">
+              <!-- bed 02 -->
+              <rect x="95" y="60" width="150" height="100" rx="6"/><line x1="95" y1="78" x2="245" y2="78"/>
+              <!-- bed 03 -->
+              <rect x="95" y="360" width="150" height="100" rx="6"/><line x1="95" y1="442" x2="245" y2="442"/>
+              <!-- primary bed -->
+              <rect x="700" y="255" width="160" height="108" rx="6"/><line x1="700" y1="275" x2="860" y2="275"/>
+              <!-- sofa + coffee table (living) -->
+              <rect x="380" y="420" width="240" height="60" rx="10"/><rect x="450" y="360" width="100" height="42" rx="4"/>
+              <!-- dining table -->
+              <rect x="430" y="185" width="140" height="86" rx="6"/>
+              <!-- kitchen island + counter -->
+              <rect x="720" y="70" width="150" height="52" rx="4"/><rect x="890" y="60" width="34" height="150" rx="3"/>
+              <!-- ensuite tub + sink -->
+              <rect x="700" y="450" width="90" height="46" rx="10"/><circle cx="900" cy="470" r="14"/>
+              <!-- bath -->
+              <circle cx="290" cy="300" r="13"/><rect x="90" y="285" width="70" height="34" rx="8"/>
+            </g>
+          </g>
+
+          <!-- labels + annotations (fade in) -->
+          <g class="plan__labels">
+            <text class="rlabel" x="200" y="205">BEDROOM 02</text><text class="rdim" x="200" y="226">3.6 × 3.2 m</text>
+            <text class="rlabel" x="200" y="300">BATH</text>
+            <text class="rlabel" x="200" y="470">BEDROOM 03</text><text class="rdim" x="200" y="491">3.6 × 2.8 m</text>
+            <text class="rlabel" x="500" y="92">ENTRY · HALL</text>
+            <text class="rlabel rlabel--lg" x="500" y="345">LIVING / DINING</text><text class="rdim" x="500" y="368">6.2 × 5.4 m</text>
+            <text class="rlabel" x="800" y="150">KITCHEN</text><text class="rdim" x="800" y="171">4.0 × 3.2 m</text>
+            <text class="rlabel" x="800" y="345">PRIMARY BEDROOM</text><text class="rdim" x="800" y="366">4.6 × 3.4 m</text>
+            <text class="rlabel" x="800" y="486">ENSUITE</text>
+            <text class="rlabel rlabel--out" x="640" y="560">TERRACE</text>
+            <!-- north arrow -->
+            <g class="plan__north" transform="translate(905,300)">
+              <circle r="22" class="north__ring"/>
+              <path d="M0 -15 L6 8 L0 2 L-6 8 Z" class="north__needle"/>
+              <text class="north__n" x="0" y="-26">N</text>
+            </g>
+            <!-- scale bar -->
+            <g class="plan__scale" transform="translate(60,600)">
+              <line x1="0" y1="0" x2="120" y2="0" class="scale__bar"/>
+              <line x1="0" y1="-5" x2="0" y2="5" class="scale__tick"/>
+              <line x1="60" y1="-5" x2="60" y2="5" class="scale__tick"/>
+              <line x1="120" y1="-5" x2="120" y2="5" class="scale__tick"/>
+              <text class="scale__t" x="0" y="20">0</text><text class="scale__t" x="60" y="20">2</text><text class="scale__t" x="120" y="20">4 m</text>
+            </g>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <!-- brand intro over the photo (fades on scroll) -->
+    <div class="tour__intro" id="tour-intro">
+      <p class="tour__eyebrow">MERIDIAN · HARBOUR MILE · A SINGLE LANDMARK RESIDENCE</p>
+      <h1 class="tour__title">A house you read<br>from the sky</h1>
+      <p class="tour__scrolltip">scroll — the roof lifts away <span aria-hidden="true">↓</span></p>
+    </div>
+
+    <!-- info panel (fades in as the plan appears) -->
+    <aside class="tour__info" id="tour-info" aria-live="polite">
+      <p class="tour__step" id="tour-step">01 / The arrival</p>
+      <h2 class="tour__headline" id="tour-caption">The villa, as it stands on the plot.</h2>
+      <ul class="tour__rooms" id="tour-rooms">
+        <li data-at="0.44"><span class="dot"></span>Living / dining — 42 m²</li>
+        <li data-at="0.54"><span class="dot"></span>Kitchen — 20 m²</li>
+        <li data-at="0.64"><span class="dot"></span>Primary suite — 34 m²</li>
+        <li data-at="0.74"><span class="dot"></span>Two further bedrooms</li>
+        <li data-at="0.84"><span class="dot"></span>Two bathrooms &amp; ensuite</li>
+      </ul>
+      <dl class="tour__meta">
+        <div><dt>Internal</dt><dd>248 m²</dd></div>
+        <div><dt>Plot</dt><dd>620 m²</dd></div>
+        <div><dt>Beds</dt><dd>3</dd></div>
+        <div><dt>From</dt><dd class="tour__price">€ 2.4 M</dd></div>
+      </dl>
+    </aside>
+
+    <div class="tour__progress" aria-hidden="true"><span id="tour-bar"></span></div>
+  </div>
+</section>
+
+<main class="content">
+  <!-- ===================== interiors ===================== -->
+  <section class="residences" id="interiors">
+    <header class="sec-head">
+      <p class="eyebrow reveal">— Inside</p>
+      <h2 class="sec-title reveal">Rooms that begin<br>where the view does</h2>
+      <p class="sec-note reveal">Every principal room opens to the terrace and the water beyond it.</p>
+    </header>
+    <div class="homes">
+      <article class="home reveal">
+        <div class="home__img"><img src="assets/res-horizon.png" alt="Living room with floor-to-ceiling glass and harbour view" loading="lazy"><span class="home__floors">Living / dining</span></div>
+        <div class="home__body">
+          <h3 class="home__name">The living room</h3>
+          <p class="home__desc">Six metres of glass that fold fully open, a fireplace cut from a single stone, oak underfoot.</p>
+        </div>
+      </article>
+      <article class="home reveal">
+        <div class="home__img"><img src="assets/res-sky.png" alt="Primary suite with double-height windows and terrace" loading="lazy"><span class="home__floors">Primary suite</span></div>
+        <div class="home__body">
+          <h3 class="home__name">The primary suite</h3>
+          <p class="home__desc">A corner of pure glass, a dressing room you walk through, a bath that faces the sunrise.</p>
+        </div>
+      </article>
+      <article class="home reveal">
+        <div class="home__img"><img src="assets/res-crown.png" alt="Terrace with pool at dusk" loading="lazy"><span class="home__floors">The terrace</span></div>
+        <div class="home__body">
+          <h3 class="home__name">The terrace</h3>
+          <p class="home__desc">A heated pool at the exact level of the horizon, an outdoor kitchen, olive trees older than the house.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== grounds ===================== -->
+  <section class="amenities" id="grounds">
+    <div class="amenities__inner">
+      <p class="eyebrow eyebrow--light reveal">— The grounds</p>
+      <h2 class="sec-title sec-title--light reveal">Everything the plan<br>doesn't show</h2>
+      <ul class="amlist">
+        <li class="amitem reveal"><span class="amitem__no">01</span><h3>Heated infinity pool</h3><p>Twenty metres, spilling toward the harbour line, warm from April to November.</p></li>
+        <li class="amitem reveal"><span class="amitem__no">02</span><h3>Guest pavilion</h3><p>A separate one-bed studio by the gate, for the people you love in small doses.</p></li>
+        <li class="amitem reveal"><span class="amitem__no">03</span><h3>Olive terrace</h3><p>Thirty mature trees, an outdoor kitchen, a table that seats the whole summer.</p></li>
+        <li class="amitem reveal"><span class="amitem__no">04</span><h3>Garage &amp; workshop</h3><p>Two cars under cover, a charger on each bay, a room for the bikes and the surfboards.</p></li>
+        <li class="amitem reveal"><span class="amitem__no">05</span><h3>Smart &amp; quiet</h3><p>Underfloor everything, triple glazing, solar on the flat roof you never see.</p></li>
+        <li class="amitem reveal"><span class="amitem__no">06</span><h3>Gated &amp; private</h3><p>One neighbour, a long drive, and a gate that knows your car.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== enquire ===================== -->
+  <section class="enquire" id="enquire">
+    <div class="enquire__inner">
+      <p class="eyebrow reveal">— Register interest</p>
+      <h2 class="enquire__title reveal">Walk it<br>in person</h2>
+      <p class="enquire__lede reveal">Private viewings by appointment. Leave your details and the selling agent will arrange a walk-through of the house and grounds.</p>
+      <form class="qform reveal" id="qform" novalidate>
+        <div class="qform__grid">
+          <div class="qform__field">
+            <label for="qf-name">Full name</label>
+            <input id="qf-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="qform__field">
+            <label for="qf-email">Email</label>
+            <input id="qf-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="qform__field">
+            <label for="qf-phone">Phone <span class="qform__opt">(optional)</span></label>
+            <input id="qf-phone" name="phone" type="tel" autocomplete="tel">
+          </div>
+          <div class="qform__field">
+            <label for="qf-when">Timeframe</label>
+            <select id="qf-when" name="when" required>
+              <option value="" selected disabled>when are you looking</option>
+              <option value="now">Ready now</option>
+              <option value="6m">Within 6 months</option>
+              <option value="year">This year</option>
+              <option value="browsing">Just admiring</option>
+            </select>
+          </div>
+        </div>
+        <p class="qform__error" id="qform-error" role="alert" aria-live="polite"></p>
+        <button class="qform__submit" type="submit">Request a viewing</button>
+        <p class="qform__consent">By registering you agree to be contacted about this residence. No third parties, ever.</p>
+      </form>
+      <div class="qform__done" id="qform-done" hidden aria-live="polite">
+        <p class="qform__done-line">Thank you — your request is with us.</p>
+        <p class="qform__done-sub">The selling agent will be in touch within two working days to arrange your private walk-through.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__inner">
+    <div class="foot__col">
+      <p class="foot__brand">MERIDIAN</p>
+      <p>No. 1 Harbour Mile · Marina district<br>A residence by Axis Living</p>
+    </div>
+    <div class="foot__col">
+      <h4>Viewings</h4>
+      <p>By appointment · Mon–Sat<br>Selling agent on site</p>
+    </div>
+    <div class="foot__col">
+      <h4>Enquiries</h4>
+      <p><a href="mailto:house@meridian.living">house@meridian.living</a><br>+34 900 000 000</p>
+    </div>
+  </div>
+  <p class="foot__fine">Floor plan is indicative and not to scale. Computer-generated imagery. Prices correct at release and subject to availability. © MMXXVI Meridian.</p>
+</footer>
+
+<a class="portal-return" href="../../index.html" aria-label="Back to Ten Tables portal">⟵ TEN TABLES</a>
+
+<script src="main.js"></script>
+</body>
+</html>

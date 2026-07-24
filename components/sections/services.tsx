@@ -94,10 +94,22 @@ export function Services() {
                     ))}
                   </div>
 
-                  <div className="mt-6 flex items-center gap-1.5 text-sm font-medium text-purple-300 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                    Saber más
-                    <ArrowUpRight size={15} />
-                  </div>
+                  {service.featured ? (
+                    <a
+                      href="/ejemplos/index.html"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="relative z-10 mt-6 flex w-fit items-center gap-1.5 text-sm font-medium text-purple-300 transition-colors hover:text-purple-200"
+                    >
+                      Ver ejemplos
+                      <ArrowUpRight size={15} />
+                    </a>
+                  ) : (
+                    <div className="mt-6 flex items-center gap-1.5 text-sm font-medium text-purple-300 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+                      Saber más
+                      <ArrowUpRight size={15} />
+                    </div>
+                  )}
                 </Card>
               </TiltCard>
             </RevealItem>

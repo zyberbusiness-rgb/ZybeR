@@ -51,6 +51,7 @@ interface InteractiveRobotSplineProps {
 export function InteractiveRobotSpline({ scene, className }: InteractiveRobotSplineProps) {
   const [loaded, setLoaded] = useState(false);
   const [failed, setFailed] = useState(false);
+  const [imgError, setImgError] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
   const isFinePointer = useFinePointer();
 
@@ -85,6 +86,34 @@ export function InteractiveRobotSpline({ scene, className }: InteractiveRobotSpl
     mouseX.set(0);
     mouseY.set(0);
   }, [mouseX, mouseY]);
+
+  // Touch / coarse-pointer devices (phones, tablets) get a lightweight static
+  // image of the robot instead of the live Spline WebGL scene, which lags on
+  // low-end mobile GPUs. If the image is missing it falls back to the cheap
+  // animated glow. Desktop keeps the full interactive 3D scene below.
+  if (!isFinePointer) {
+    return (
+      <div className={cn("relative w-full h-full", className)}>
+        {!imgError ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src="/robot-mobile.png"
+            alt="Asistente robot de ZybeR"
+            draggable={false}
+            onError={() => setImgError(true)}
+            className="w-full h-full object-cover object-center select-none pointer-events-none"
+          />
+        ) : (
+          <div className="absolute inset-0 flex items-center justify-center">
+            <div className="relative h-24 w-24">
+              <div className="absolute inset-0 rounded-full bg-purple-500/25 blur-2xl animate-pulse-glow" />
+              <div className="absolute inset-0 rounded-full border border-purple-400/30 bg-purple-500/10" />
+            </div>
+          </div>
+        )}
+      </div>
+    );
+  }
 
   return (
     <motion.div

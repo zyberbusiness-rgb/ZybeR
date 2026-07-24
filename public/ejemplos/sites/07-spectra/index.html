@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPECTRA — dessert laboratory</title>
+<meta name="description" content="Sugar, refracted. A tasting laboratory for impossible desserts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700&family=Space+Grotesk:wght@300;400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f2f4f7'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23ff9ee0' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%239ee8ff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stage" id="stage" aria-hidden="true">
+  <canvas id="lab"></canvas>
+</div>
+
+<div class="hud" aria-hidden="true">
+  <div class="hud__corner hud__corner--tl">
+    <span class="hud__brand">SPECTRA</span>
+    <span class="hud__sub">dessert laboratory</span>
+  </div>
+  <div class="hud__corner hud__corner--tr">
+    <span class="hud__mono" id="hud-clock">00:00:00</span>
+    <span class="hud__mono hud__dim">SPECIMEN 001 · LIVE</span>
+  </div>
+  <div class="hud__corner hud__corner--bl">
+    <span class="hud__mono hud__dim">TEMP −196°C → 34°C</span>
+    <span class="hud__mono hud__dim">REFRACTION INDEX 1.52</span>
+  </div>
+  <div class="hud__corner hud__corner--br">
+    <span class="hud__mono blink">● REC</span>
+  </div>
+</div>
+
+<header class="hero">
+  <h1 class="hero__title">
+    <span class="holo">SUGAR,</span>
+    <span class="holo holo--two">REFRACTED.</span>
+  </h1>
+  <p class="hero__sub">A tasting laboratory for desserts that shouldn't exist — and briefly, gloriously, do.</p>
+  <a class="hero__scroll" href="#collection">SCROLL TO ANALYZE <span class="hero__scroll-arrow">↓</span></a>
+</header>
+
+<main class="content">
+  <section class="collection" id="collection">
+    <header class="sec-head">
+      <p class="sec-eyebrow reveal">— THE COLLECTION / FLIGHT OF FOUR</p>
+      <h2 class="sec-title reveal">Tonight's <span class="holo-inline">specimens</span></h2>
+    </header>
+
+    <div class="specimens">
+      <article class="specimen reveal" tabindex="0">
+        <div class="specimen__photo">
+          <img src="assets/hero.png" alt="An iridescent glass-like sphere dessert on a white pedestal, wreathed in nitrogen vapor">
+        </div>
+        <div class="specimen__data">
+          <h3 class="specimen__name">Nº01 — PRISM</h3>
+          <p class="specimen__desc">Isomalt sphere, yuzu cloud core, edible thin-film coating. Splits candlelight into seven flavours.</p>
+          <dl class="specimen__table">
+            <div><dt>STATE</dt><dd>solid → vapor</dd></div>
+            <div><dt>TEMP</dt><dd>−12°C</dd></div>
+            <div><dt>SPECTRUM</dt><dd>full visible</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="specimen reveal" tabindex="0">
+        <div class="specimen__swatch specimen__swatch--vapor" aria-hidden="true"><span>02</span></div>
+        <div class="specimen__data">
+          <h3 class="specimen__name">Nº02 — VAPOR</h3>
+          <p class="specimen__desc">A dessert you inhale. Lychee &amp; bergamot fog, condensed on a chilled silver spoon at the table.</p>
+          <dl class="specimen__table">
+            <div><dt>STATE</dt><dd>aerosol</dd></div>
+            <div><dt>TEMP</dt><dd>4°C</dd></div>
+            <div><dt>DURATION</dt><dd>40 seconds</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="specimen reveal" tabindex="0">
+        <div class="specimen__swatch specimen__swatch--static" aria-hidden="true"><span>03</span></div>
+        <div class="specimen__data">
+          <h3 class="specimen__name">Nº03 — STATIC</h3>
+          <p class="specimen__desc">Popping-sugar ganache under a chocolate faraday cage. Eats like a thunderstorm, politely.</p>
+          <dl class="specimen__table">
+            <div><dt>STATE</dt><dd>unstable</dd></div>
+            <div><dt>TEMP</dt><dd>18°C</dd></div>
+            <div><dt>CHARGE</dt><dd>audible</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="specimen reveal" tabindex="0">
+        <div class="specimen__swatch specimen__swatch--mirage" aria-hidden="true"><span>04</span></div>
+        <div class="specimen__data">
+          <h3 class="specimen__name">Nº04 — MIRAGE</h3>
+          <p class="specimen__desc">Clear as water, tastes of tarte tatin. Twelve hours of clarification for eleven seconds of disbelief.</p>
+          <dl class="specimen__table">
+            <div><dt>STATE</dt><dd>liquid</dd></div>
+            <div><dt>TEMP</dt><dd>34°C</dd></div>
+            <div><dt>OPACITY</dt><dd>0.00</dd></div>
+          </dl>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="process" id="process">
+    <header class="sec-head">
+      <p class="sec-eyebrow reveal">— METHOD / REPEATED NIGHTLY</p>
+      <h2 class="sec-title reveal">Three phases,<br>no shortcuts</h2>
+    </header>
+    <ol class="phases">
+      <li class="phase reveal">
+        <span class="phase__num">01</span>
+        <h3>DISTILL</h3>
+        <p>Every flavour reduced to its clearest possible statement. If it needs explaining, it goes back.</p>
+      </li>
+      <li class="phase reveal">
+        <span class="phase__num">02</span>
+        <h3>FREEZE</h3>
+        <p>Liquid nitrogen at −196°C stops time mid-flavour. The moment is the ingredient.</p>
+      </li>
+      <li class="phase reveal">
+        <span class="phase__num">03</span>
+        <h3>REFRACT</h3>
+        <p>Light, temperature and texture bent until the familiar arrives from an unfamiliar angle.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="reserve" id="reserve">
+    <div class="reserve__inner reveal">
+      <p class="sec-eyebrow sec-eyebrow--light">— RESERVATIONS / EIGHT SEATS NIGHTLY</p>
+      <h2 class="reserve__title">Book a <span class="holo-inline">flight</span></h2>
+      <p class="reserve__body">One counter, eight seats, four specimens, seventy minutes. The laboratory opens at 20:00 and again at 22:00. White coats provided; curiosity assumed.</p>
+      <a class="reserve__link" href="mailto:lab@spectra.dessert">lab@spectra.dessert</a>
+      <p class="reserve__fine">SPECTRA · Pier 9 Laboratory Row · flights released on the 1st, they go fast</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="hud__mono hud__dim">© MMXXVI SPECTRA — all specimens consumed in testing</p>
+</footer>
+
+<a class="portal-return" href="../../index.html" aria-label="Back to Ten Tables portal">⟵ TEN TABLES</a>
+
+<script src="vendor/three.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CATHEDRA — carnem et ignem</title>
+<meta name="description" content="A steakhouse in a deconsecrated chapel. Meat, fire, candlelight. Dusk till the last ember.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Cinzel:wght@400;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0908'/%3E%3Ctext x='16' y='25' font-family='Georgia' font-size='24' fill='%23a98243' text-anchor='middle'%3E†%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="candlelight" id="candlelight" aria-hidden="true"></div>
+
+<nav class="nav">
+  <a class="nav__brand" href="#top">Cathedra</a>
+  <div class="nav__links">
+    <a href="#rites">The Rites</a>
+    <a href="#reliquary">The Reliquary</a>
+    <a href="#communion">Communion</a>
+    <a class="nav__cta" href="#pew">Request a Pew</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero__image" aria-hidden="true"></div>
+  <div class="hero__vignette" aria-hidden="true"></div>
+  <canvas class="hero__embers" id="embers" aria-hidden="true"></canvas>
+  <div class="hero__content">
+    <p class="hero__latin">✠ &nbsp;CARNEM ET IGNEM&nbsp; ✠</p>
+    <h1 class="hero__title">Cathedra</h1>
+    <p class="hero__sub">A steakhouse in a deconsecrated chapel.<br>Fire only. Candlelight only. No clocks.</p>
+    <a class="hero__cta" href="#rites">Descend to the menu</a>
+  </div>
+  <p class="hero__hours" aria-hidden="true">DUSK — THE LAST EMBER</p>
+</header>
+
+<section class="rites" id="rites">
+  <header class="rites__head">
+    <p class="eyebrow reveal">Ordo Carnis</p>
+    <h2 class="section-title reveal">The Rites</h2>
+    <p class="rites__note reveal">Each cut is aged in the reliquary below the nave, blessed with salt, and finished over vine embers. Weights are before the fire takes its tithe.</p>
+  </header>
+
+  <ol class="cuts">
+    <li class="cut reveal" tabindex="0">
+      <span class="cut__numeral">I</span>
+      <div class="cut__body">
+        <h3 class="cut__name">The Tomahawk</h3>
+        <p class="cut__detail">1.2 kg on the bone · 45 days in the dark · for two penitents, or one unrepentant</p>
+      </div>
+      <span class="cut__price">120</span>
+    </li>
+    <li class="cut reveal" tabindex="0">
+      <span class="cut__numeral">II</span>
+      <div class="cut__body">
+        <h3 class="cut__name">Ribeye of the Order</h3>
+        <p class="cut__detail">400 g · 60 days · cap left gloriously intact, seared until it confesses</p>
+      </div>
+      <span class="cut__price">58</span>
+    </li>
+    <li class="cut reveal" tabindex="0">
+      <span class="cut__numeral">III</span>
+      <div class="cut__body">
+        <h3 class="cut__name">Blackened Short Rib</h3>
+        <p class="cut__detail">12 hours in the ember pit · lacquered in its own reduction · falls from the bone at a glance</p>
+      </div>
+      <span class="cut__price">44</span>
+    </li>
+    <li class="cut reveal" tabindex="0">
+      <span class="cut__numeral">IV</span>
+      <div class="cut__body">
+        <h3 class="cut__name">The Heretic</h3>
+        <p class="cut__detail">celeriac, whole-roasted in ash for six hours · the cut for those who renounce meat · still gets the good knife</p>
+      </div>
+      <span class="cut__price">29</span>
+    </li>
+    <li class="cut reveal" tabindex="0">
+      <span class="cut__numeral">V</span>
+      <div class="cut__body">
+        <h3 class="cut__name">Vespers Porterhouse</h3>
+        <p class="cut__detail">900 g · 90 days · the last one each night is rung out on the chapel bell</p>
+      </div>
+      <span class="cut__price">98</span>
+    </li>
+  </ol>
+</section>
+
+<section class="reliquary" id="reliquary">
+  <div class="reliquary__image" aria-hidden="true"></div>
+  <div class="reliquary__content">
+    <p class="eyebrow eyebrow--gold reveal">Beneath the nave</p>
+    <h2 class="section-title reveal">The Reliquary</h2>
+    <p class="reliquary__body reveal">Where the crypt once kept saints, we keep sirloins. Pink salt bricks line the walls, the air holds at two degrees, and every cut rests in silence until it is called upstairs.</p>
+    <div class="reliquary__stats">
+      <div class="rstat reveal"><span class="rstat__num">90</span><span class="rstat__label">days, longest ageing</span></div>
+      <div class="rstat reveal"><span class="rstat__num">2°</span><span class="rstat__label">and never a degree more</span></div>
+      <div class="rstat reveal"><span class="rstat__num">400</span><span class="rstat__label">salt bricks in the walls</span></div>
+      <div class="rstat reveal"><span class="rstat__num">0</span><span class="rstat__label">electric lights below stairs</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="communion" id="communion">
+  <div class="communion__inner">
+    <p class="eyebrow reveal">Communion</p>
+    <h2 class="section-title reveal">Bread, wine,<br>and what burns</h2>
+    <div class="communion__cols">
+      <div class="communion__col reveal">
+        <h3>From the fire</h3>
+        <ul>
+          <li>Bone marrow, burnt onion, rye <span>14</span></li>
+          <li>Coal-baked potato, black garlic butter <span>11</span></li>
+          <li>Charred hispi, anchovy cream <span>12</span></li>
+        </ul>
+      </div>
+      <div class="communion__col reveal">
+        <h3>From the cellar</h3>
+        <ul>
+          <li>House claret, by the chalice <span>13</span></li>
+          <li>Nebbiolo, older than the staff <span>19</span></li>
+          <li>Mead, for the committed <span>9</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="pew" id="pew">
+  <div class="pew__inner">
+    <p class="hero__latin reveal">✠</p>
+    <h2 class="section-title reveal">Request a Pew</h2>
+    <p class="pew__body reveal">Two seatings nightly, vespers and compline. The long refectory table seats twelve strangers who rarely stay strangers.</p>
+    <form class="pform reveal" id="pform" novalidate>
+      <div class="pform__grid">
+        <div class="pform__field">
+          <label for="pf-name">Name, real or invented</label>
+          <input id="pf-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="pform__field">
+          <label for="pf-email">Email</label>
+          <input id="pf-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="pform__field">
+          <label for="pf-date">Night</label>
+          <input id="pf-date" name="date" type="date" required>
+        </div>
+        <div class="pform__field">
+          <label for="pf-seating">Seating</label>
+          <select id="pf-seating" name="seating" required>
+            <option value="" selected disabled>choose your hour</option>
+            <option value="vespers">Vespers — 18:30</option>
+            <option value="compline">Compline — 21:30</option>
+          </select>
+        </div>
+        <div class="pform__field">
+          <label for="pf-party">Souls</label>
+          <select id="pf-party" name="party" required>
+            <option value="" selected disabled>—</option>
+            <option>1</option><option>2</option><option>3</option><option>4</option>
+            <option>5</option><option>6</option>
+            <option value="12">12 — the whole refectory table</option>
+          </select>
+        </div>
+      </div>
+      <p class="pform__error" id="pform-error" role="alert" aria-live="polite"></p>
+      <button class="pform__submit" type="submit">Request the Pew</button>
+    </form>
+    <div class="pform__done" id="pform-done" hidden aria-live="polite">
+      <p class="pform__done-latin" aria-hidden="true">✠</p>
+      <p class="pform__done-line">Your pew is held.</p>
+      <p class="pform__done-sub">Expect word by email before the bells. Arrive hungry; leave changed.</p>
+    </div>
+    <p class="pew__fine">The Old Chapel, Blackfriars Lane · dusk till the last ember · © MMXXVI Cathedra</p>
+  </div>
+</footer>
+
+<a class="portal-return" href="../../index.html" aria-label="Back to Ten Tables portal">⟵ Ten Tables</a>
+
+<script src="main.js"></script>
+</body>
+</html>

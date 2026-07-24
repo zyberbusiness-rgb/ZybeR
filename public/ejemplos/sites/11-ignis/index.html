@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IGNIS — everything meets the fire</title>
+<meta name="description" content="A live-fire tasting house. One hearth, twelve seats, nothing raw by the end.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Space+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0806'/%3E%3Cpath d='M16 5 C20 12 24 14 20 22 C19 25 13 25 12 22 C10 18 14 17 12 12 C15 14 14 9 16 5 Z' fill='%23ff5a1f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stage" id="stage" aria-hidden="true">
+  <canvas id="hearth"></canvas>
+</div>
+<div class="stage__veil" aria-hidden="true"></div>
+
+<div class="hud" aria-hidden="true">
+  <span class="hud__temp" id="hud-temp">HEARTH 540°C</span>
+  <span class="hud__mark">IGNIS · No 07</span>
+</div>
+
+<nav class="nav">
+  <a class="nav__brand" href="#top">IGNIS</a>
+  <div class="nav__links">
+    <a href="#fire">The Fire</a>
+    <a href="#menu">The Coals</a>
+    <a href="#hearth">The Hearth</a>
+    <a class="nav__cta" href="#book">Reserve</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero__inner">
+    <p class="hero__eyebrow">LIVE-FIRE TASTING HOUSE · SINCE THE FIRST SPARK</p>
+    <h1 class="hero__title">IGNIS</h1>
+    <p class="hero__sub">Everything meets the fire.<br>Even the ice. Especially the ice.</p>
+    <a class="hero__cta" href="#menu">Feed the fire ↓</a>
+  </div>
+  <p class="hero__hint" id="fire-hint">drag through the coals — they wake up</p>
+</header>
+
+<main class="content">
+  <section class="fire" id="fire">
+    <p class="sec-eyebrow reveal">— THE ONLY RULE</p>
+    <h2 class="fire__statement reveal">There is no stove. There is no oven. There is a <em>hearth</em>, and there is <em>you</em>, and between you seven metres of flame doing all the cooking there will ever be.</h2>
+    <div class="fire__facts">
+      <div class="ffact reveal"><span class="ffact__num">1</span><span class="ffact__label">hearth, oak &amp; vine</span></div>
+      <div class="ffact reveal"><span class="ffact__num">540°</span><span class="ffact__label">celsius at the bar</span></div>
+      <div class="ffact reveal"><span class="ffact__num">0</span><span class="ffact__label">gas lines in the building</span></div>
+      <div class="ffact reveal"><span class="ffact__num">IX</span><span class="ffact__label">courses, all touched by flame</span></div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <header class="sec-head">
+      <p class="sec-eyebrow reveal">— FROM THE COALS / TONIGHT</p>
+      <h2 class="sec-title reveal">Nine things,<br>each a little on fire</h2>
+      <p class="menu__note reveal">The board changes with what the flame gets first. Full hearth menu — 145 · flight of smoke &amp; wine 95</p>
+    </header>
+
+    <div class="dishes">
+      <article class="dish dish--photo reveal">
+        <div class="dish__img"><img src="assets/dish-ember-leek.png" alt="Charred whole leeks pulled from the embers, dressed in ash vinaigrette" loading="lazy"></div>
+        <div class="dish__body">
+          <div class="dish__row"><h3>Ember Leeks</h3><span class="dish__price">18</span></div>
+          <p>Buried whole in the coals until black, peeled to silk, ash-and-hazelnut vinaigrette.</p>
+        </div>
+      </article>
+
+      <article class="dish dish--photo reveal">
+        <div class="dish__img"><img src="assets/dish-turbot.png" alt="Whole turbot grilled over open flame, glossy and charred" loading="lazy"></div>
+        <div class="dish__body">
+          <div class="dish__row"><h3>Turbot on the Bone</h3><span class="dish__price">46</span></div>
+          <p>Grilled whole in an iron cage, basted in its own fat, burnt-lemon and caper butter.</p>
+        </div>
+      </article>
+
+      <article class="dish dish--photo reveal">
+        <div class="dish__img"><img src="assets/dish-rib.png" alt="Aged beef rib cooked over live fire with a charred crust" loading="lazy"></div>
+        <div class="dish__body">
+          <div class="dish__row"><h3>The 55-Day Rib</h3><span class="dish__price">62</span></div>
+          <p>Dry-aged over the vine embers, rested in the warm mouth of the hearth, smoked bone marrow.</p>
+        </div>
+      </article>
+
+      <article class="dish reveal">
+        <div class="dish__body">
+          <div class="dish__row"><h3>Blistered Bread &amp; Dripping</h3><span class="dish__price">9</span></div>
+          <p>Sourdough charred on the bars, the week's rendered fat, smoked salt.</p>
+        </div>
+      </article>
+      <article class="dish reveal">
+        <div class="dish__body">
+          <div class="dish__row"><h3>Grilled Gem &amp; Anchovy</h3><span class="dish__price">14</span></div>
+          <p>Little gems seared cut-side down, warm anchovy cream, charred chilli.</p>
+        </div>
+      </article>
+      <article class="dish reveal">
+        <div class="dish__body">
+          <div class="dish__row"><h3>Fire &amp; Ice Cream</h3><span class="dish__price">12</span></div>
+          <p>Smoked-cream ice cream, torched at the table, burnt-honey brittle. Yes, the ice meets the fire.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="hearth" id="hearth">
+    <header class="sec-head">
+      <p class="sec-eyebrow reveal">— THE HEARTH</p>
+      <h2 class="sec-title reveal">Twelve stools,<br>one open flame</h2>
+    </header>
+    <blockquote class="hearth__quote reveal">
+      <p>“I don't have a thermostat. I have my hand, the sound the fat makes, and forty years of being wrong until I wasn't.”</p>
+      <cite><span class="hearth__name">Tomás Vera</span><span class="hearth__role">Fire cook — one hearth, no second location</span></cite>
+    </blockquote>
+    <div class="hearth__grid">
+      <div class="hgrid reveal"><h3>How it runs</h3><p>One seating at the bar, 19:30. You watch every plate leave the flame. There is no back kitchen to hide in.</p></div>
+      <div class="hgrid reveal"><h3>The wood</h3><p>Holm oak for heat, old vine for perfume, a little apple when the desserts come. Never charcoal from a bag.</p></div>
+      <div class="hgrid reveal"><h3>Come hungry</h3><p>Nine courses, two hours, and a smell of woodsmoke in your coat that lasts until Tuesday. Worth it.</p></div>
+    </div>
+  </section>
+
+  <section class="book" id="book">
+    <div class="book__inner">
+      <p class="sec-eyebrow sec-eyebrow--warm reveal">— RESERVATIONS / TWELVE STOOLS NIGHTLY</p>
+      <h2 class="book__title reveal">Pull up a stool<br>to the <em>fire</em></h2>
+      <form class="fform reveal" id="fform" novalidate>
+        <div class="fform__grid">
+          <div class="fform__field">
+            <label for="ff-name">Name</label>
+            <input id="ff-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="fform__field">
+            <label for="ff-email">Email</label>
+            <input id="ff-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="fform__field">
+            <label for="ff-date">Date</label>
+            <input id="ff-date" name="date" type="date" required>
+          </div>
+          <div class="fform__field">
+            <label for="ff-guests">Stools</label>
+            <select id="ff-guests" name="guests" required>
+              <option value="" selected disabled>—</option>
+              <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
+            </select>
+          </div>
+          <div class="fform__field fform__field--wide">
+            <label for="ff-notes">Anything the fire should know <span class="fform__opt">(allergies, occasions)</span></label>
+            <input id="ff-notes" name="notes" type="text">
+          </div>
+        </div>
+        <p class="fform__error" id="fform-error" role="alert" aria-live="polite"></p>
+        <button class="fform__submit" type="submit">Request a stool</button>
+        <p class="fform__hint">One seating, 19:30 · we confirm within the day · no à la carte, only the fire's choice</p>
+      </form>
+      <div class="fform__done" id="fform-done" hidden aria-live="polite">
+        <p class="fform__done-line">Your stool is by the flame.</p>
+        <p class="fform__done-sub">We'll email to confirm. Wear something you don't mind smelling of woodsmoke — everything here does.</p>
+      </div>
+      <p class="book__fine">IGNIS · Warehouse 4, the old foundry district · Wed–Sun, one seating · fuego@ignis.fire</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot__mark">IGNIS</p>
+  <p class="foot__line">© MMXXVI — lit at four, out by midnight, cold by morning</p>
+</footer>
+
+<a class="portal-return" href="../../index.html" aria-label="Back to Ten Tables portal">⟵ TEN TABLES</a>
+
+<script src="vendor/three.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
