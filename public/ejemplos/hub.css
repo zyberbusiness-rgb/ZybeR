@@ -45,6 +45,19 @@ a:focus-visible { outline: 2px solid var(--paper); outline-offset: -4px; }
   text-align: center;
   padding: clamp(2rem, 4vh, 3.4rem) 1.5rem 1.2rem;
 }
+.head__logo {
+  display: inline-block;
+  margin-bottom: 1.4rem;
+  opacity: 0;
+  animation: fade-down 1s .1s forwards;
+  transition: opacity .25s;
+}
+.head__logo:hover { opacity: 0.8; }
+.head__logo img {
+  height: clamp(30px, 4.5vw, 40px);
+  width: auto;
+  display: block;
+}
 .head__eyebrow {
   font-family: var(--mono);
   font-size: 0.62rem;
